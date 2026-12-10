@@ -1,0 +1,131 @@
+#!/usr/bin/env python3
+"""Write hardware/block_diagram.svg (spec section 14): the FRA-10M signal, clock and power blocks.
+
+    python3 scripts/gen_block_diagram.py
+
+Plain SVG, no dependencies.  Part numbers are the ones in scripts/design.py.
+"""
+from __future__ import annotations
+
+from pathlib import Path
+from xml.sax.saxutils import escape
+
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT / "hardware" / "block_diagram.svg"
+
+W, H = 1200, 760
+COL = {"dig": "#dbe8f6", "ana": "#e3f2e1", "clk": "#fbe9d0", "pwr": "#f3e0e6", "con": "#eeeeee"}
+
+# id: (x, y, w, h, kind, title, subtitle)
+B = {
+    "usb":   (20, 300, 110, 56, "con", "USB-C", "FS data only"),
+    "swd":   (20, 380, 110, 40, "con", "SWD (J3)", ""),
+    "mcu":   (170, 290, 170, 140, "dig", "RP2350A", "PIO + DMA, USB, SPI, I2C"),
+    "flash": (170, 450, 170, 36, "dig", "W25Q32 flash", ""),
+    "dds":   (400, 70, 160, 64, "ana", "AD9954 DDS", "25 MHz x10 = 250 MHz"),
+    "lc":    (590, 70, 130, 64, "ana", "LC 5th order", "fc ~45 MHz"),
+    "diff":  (750, 70, 130, 64, "ana", "OPA695", "diff -> SE"),
+    "dac":   (400, 160, 160, 56, "ana", "DAC80501", "16 bit LF DAC"),
+    "lfamp": (590, 160, 130, 56, "ana", "OPA192", "+-0.5 V, 18 kHz"),
+    "sel":   (910, 100, 120, 90, "ana", "relays", "HF/LF, /10, /10"),
+    "buf":   (910, 210, 120, 56, "ana", "OPA695 G=+2", "+ 49.9R, mute"),
+    "exc":   (1065, 210, 115, 56, "con", "EXC OUT", "BNC"),
+    "emon":  (1065, 330, 115, 50, "con", "E MON IN", "BNC"),
+    "imon":  (1065, 470, 115, 50, "con", "I MON IN", "BNC"),
+    "efe":   (880, 320, 160, 70, "ana", "E front end", "range relay, OPA810"),
+    "ife":   (880, 460, 160, 70, "ana", "I front end", "range relay, OPA810"),
+    "fda":   (700, 380, 150, 90, "ana", "THS4541 x2 + AAF", "SE -> diff, 17 MHz"),
+    "adc":   (520, 330, 150, 110, "ana", "ADC3662", "2ch 16 bit 25 MSPS, DDC /32"),
+    "lvds":  (370, 345, 120, 70, "dig", "DS90LV048A", "SLVDS -> 3.3 V"),
+    "lfadc": (520, 470, 150, 56, "ana", "ADS131M02", "2ch 24 bit LF"),
+    "ctl":   (400, 560, 220, 56, "dig", "TCA9535 + TPL7407L", "relay drivers, I2C"),
+    "trig":  (20, 450, 110, 40, "con", "TRIG BNC", "3.3 V"),
+    "xo":    (720, 560, 120, 56, "clk", "25 MHz XO", ""),
+    "fan":   (870, 560, 150, 56, "clk", "LMK1C1104", "fan-out x4"),
+    "dclk":  (870, 640, 150, 56, "clk", "/2 + DS90LV011A", "ADC DCLKIN"),
+    "pin":   (20, 560, 110, 56, "con", "DC IN 12 V", "PTC, TVS, rev."),
+    "dcdc":  (160, 560, 200, 56, "pwr", "TPS62933F x2", "5 V, 3.3 V"),
+    "rails": (160, 640, 480, 70, "pwr", "LM27762 +-4 V, TPS72301 -1.5 V",
+              "LP5907 3V3_A / 3V3_CLK, TPS7A2018 1V8_ADC / 1V8_DDS"),
+}
+
+# (from, to, label, colour)
+E = [
+    ("usb", "mcu", "", "#333"), ("swd", "mcu", "", "#333"), ("mcu", "flash", "QSPI", "#333"),
+    ("mcu", "dds", "SPI", "#2a6ab8"), ("mcu", "dac", "SPI", "#2a6ab8"),
+    ("dds", "lc", "", "#2e7d32"), ("lc", "diff", "", "#2e7d32"), ("dac", "lfamp", "", "#2e7d32"),
+    ("diff", "sel", "HF", "#2e7d32"), ("lfamp", "sel", "LF", "#2e7d32"), ("sel", "buf", "", "#2e7d32"),
+    ("buf", "exc", "", "#2e7d32"),
+    ("emon", "efe", "", "#2e7d32"), ("imon", "ife", "", "#2e7d32"),
+    ("efe", "fda", "", "#2e7d32"), ("ife", "fda", "", "#2e7d32"), ("fda", "adc", "", "#2e7d32"),
+    ("efe", "lfadc", "", "#2e7d32"), ("ife", "lfadc", "", "#2e7d32"),
+    ("adc", "lvds", "SLVDS", "#2a6ab8"), ("lvds", "mcu", "PIO", "#2a6ab8"),
+    ("lfadc", "mcu", "SPI", "#2a6ab8"), ("mcu", "ctl", "I2C", "#2a6ab8"), ("trig", "mcu", "", "#2a6ab8"),
+    ("xo", "fan", "", "#c77700"), ("fan", "adc", "CLK", "#c77700"), ("fan", "dds", "REFCLK", "#c77700"),
+    ("fan", "mcu", "XIN", "#c77700"), ("fan", "dclk", "", "#c77700"), ("dclk", "adc", "", "#c77700"),
+    ("pin", "dcdc", "", "#a33"), ("dcdc", "rails", "", "#a33"),
+]
+
+
+def centre(b):
+    x, y, w, h = b[:4]
+    return x + w / 2, y + h / 2
+
+
+def edge_point(b, tx, ty):
+    """Where the line from the box centre toward (tx, ty) leaves the box."""
+    x, y, w, h = b[:4]
+    cx, cy = centre(b)
+    dx, dy = tx - cx, ty - cy
+    if dx == 0 and dy == 0:
+        return cx, cy
+    sx = (w / 2) / abs(dx) if dx else float("inf")
+    sy = (h / 2) / abs(dy) if dy else float("inf")
+    s = min(sx, sy)
+    return cx + dx * s, cy + dy * s
+
+
+def main() -> int:
+    o = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" '
+         'font-family="Helvetica, Arial, sans-serif">',
+         '<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" '
+         'orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs>',
+         f'<rect width="{W}" height="{H}" fill="#fff"/>',
+         '<text x="20" y="36" font-size="22" font-weight="bold">FRA-10M rev0.1 block diagram</text>',
+         '<text x="20" y="58" font-size="13" fill="#555">4-layer 100 x 100 mm, all SMT on TOP. '
+         'Generated by scripts/gen_block_diagram.py</text>']
+    labels = []          # drawn last, over the boxes
+    for a, b, label, col in E:
+        ba, bb = B[a], B[b]
+        x1, y1 = edge_point(ba, *centre(bb))
+        x2, y2 = edge_point(bb, *centre(ba))
+        o.append(f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{col}" '
+                 'stroke-width="1.8" marker-end="url(#a)"/>')
+        if label:
+            labels.append(f'<text x="{(x1 + x2) / 2:.1f}" y="{(y1 + y2) / 2 + 4:.1f}" font-size="11" '
+                          f'text-anchor="middle" fill="{col}" stroke="#fff" stroke-width="4" '
+                          f'paint-order="stroke">{escape(label)}</text>')
+    for x, y, w, h, kind, title, sub in B.values():
+        o.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="6" fill="{COL[kind]}" '
+                 'stroke="#555" stroke-width="1"/>')
+        ty = y + h / 2 + (-3 if sub else 5)
+        o.append(f'<text x="{x + w / 2}" y="{ty}" font-size="13" font-weight="bold" '
+                 f'text-anchor="middle">{escape(title)}</text>')
+        if sub:
+            o.append(f'<text x="{x + w / 2}" y="{ty + 16}" font-size="11" text-anchor="middle" '
+                     f'fill="#333">{escape(sub)}</text>')
+    o.extend(labels)
+    legend = [("dig", "digital"), ("ana", "analog"), ("clk", "clock"), ("pwr", "power"), ("con", "connector")]
+    for i, (k, t) in enumerate(legend):
+        x = 700 + i * 98
+        o.append(f'<rect x="{x}" y="22" width="16" height="16" fill="{COL[k]}" stroke="#555"/>'
+                 f'<text x="{x + 22}" y="35" font-size="12">{t}</text>')
+    o.append("</svg>")
+    OUT.parent.mkdir(parents=True, exist_ok=True)
+    OUT.write_text("\n".join(o) + "\n")
+    print(f"wrote {OUT.relative_to(ROOT)}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
