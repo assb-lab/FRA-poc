@@ -1,0 +1,78 @@
+* FRA-10M small-signal macro models (ngspice).
+* Vendor PSpice models were not used (not redistributable / not ngspice-verified);
+* these are linear macro models built from the datasheet numbers below.  They are
+* adequate for loop-gain / phase-margin and passband estimates, NOT for distortion,
+* slew, noise, rail clipping or overload recovery.  Second-pole positions are
+* assumptions (marked "ASSUMED") chosen conservatively; see sim/README.md.
+
+* ---------------------------------------------------------------- OPA810 (VFA)
+* Aol 120 dB, GBWP 70 MHz (SBOS799 Table 6.5), Ccm 2 pF, Cdiff 0.5 pF,
+* open-loop output impedance ~25 ohm at HF (Fig 6-49, read approx),
+* second pole 200 MHz ASSUMED.
+.subckt OPA810M inp inn vo
+Ccmp inp 0 2p
+Ccmn inn 0 2p
+Cdif inp inn 0.5p
+G1 0 n1 inp inn 1
+R1 n1 0 1e6
+C1 n1 0 {1/(6.2832*1e6*70)}
+E2 n2 0 n1 0 1
+R2 n2 n3 1
+C2 n3 0 {1/(6.2832*{P2_810})}
+E3 n4 0 n3 0 1
+Ro n4 vo 25
+.ends
+
+* ---------------------------------------------------------------- THS4541 (FDA)
+* differential Aol 119 dB, GBWP 850 MHz (SLOS375B), outputs 10 ohm,
+* second pole 600 MHz ASSUMED (conservative), ideal Vocm loop, Cin 1 pF.
+.subckt THS4541M inp inm op om vocm
+Cinp inp 0 1p
+Cinm inm 0 1p
+G1 0 n1 inp inm 1
+R1 n1 0 8.9e5
+C1 n1 0 {1/(6.2832*850e6*GBW_SCALE_4541)}
+E2 n2 0 n1 0 1
+R2 n2 n3 1
+C2 n3 0 {1/(6.2832*600e6)}
+Ep np 0 value={V(vocm)+V(n3)/2}
+Em nm 0 value={V(vocm)-V(n3)/2}
+Rop np op 10
+Rom nm om 10
+.ends
+
+* ---------------------------------------------------------------- OPA695 (CFA)
+* Zol 300 kOhm (SBOS293), inverting input resistance 20 ohm, transimpedance
+* bandwidth set so G=+2/Rf=511 gives ~900 MHz (datasheet), second pole 1.2 GHz
+* ASSUMED, Ro 3 ohm, input C 1.2 pF (noninverting 2 pF).
+.subckt OPA695M inp inn vo
+Cinp inp 0 1.2p
+Cinn inn 0 2p
+E1 nb 0 inp 0 1
+Vs nb nbx 0
+Ri nbx inn 20
+F1 0 n1 Vs 1
+R1 n1 0 300k
+C1 n1 0 {1/(6.2832*300e3*1.65e6)}
+E2 n2 0 n1 0 1
+R2 n2 n3 1
+C2 n3 0 {1/(6.2832*1.2e9)}
+E3 n4 0 n3 0 1
+Ro n4 vo 3
+.ends
+
+* ---------------------------------------------------------------- OPA192 (VFA)
+* Aol 140 dB, GBW 10 MHz (SBOS620), open-loop Zo ~150 ohm (Fig 31 approx),
+* second pole 30 MHz ASSUMED, Cin 6 pF.
+.subckt OPA192M inp inn vo
+Ccmp inp 0 6p
+Ccmn inn 0 6p
+G1 0 n1 inp inn 1
+R1 n1 0 1e7
+C1 n1 0 {1/(6.2832*10e6)}
+E2 n2 0 n1 0 1
+R2 n2 n3 1
+C2 n3 0 {1/(6.2832*30e6)}
+E3 n4 0 n3 0 1
+Ro n4 vo 150
+.ends

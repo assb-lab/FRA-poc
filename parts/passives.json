@@ -1,0 +1,1852 @@
+{
+ "parts": {
+  "diel=X7R|kind=C|pkg=1206|value=10uF|volt=25V": {
+   "spec": {
+    "kind": "C",
+    "value": "10uF",
+    "pkg": "1206",
+    "diel": "X7R",
+    "volt": "25V"
+   },
+   "keyword": "10uF 1206",
+   "candidates": 110,
+   "choice": {
+    "lcsc": "C13585",
+    "mpn": "CL31A106KBHNNNE",
+    "brand": "Samsung Electro-Mechanics",
+    "package": "1206",
+    "library": "basic",
+    "preferred": false,
+    "stock": 3493584,
+    "price_1": 0.0728,
+    "category": "Multilayer Ceramic Capacitors MLCC - SMD/SMT",
+    "describe": "10uF 50V X5R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL31A106KBHNNNE_C13585.pdf"
+   },
+   "runner_up": [
+    "C14860",
+    "C33546013",
+    "C454102"
+   ]
+  },
+  "kind=R|pkg=0603|tol=1%|value=511k": {
+   "spec": {
+    "kind": "R",
+    "value": "511k",
+    "pkg": "0603",
+    "tol": "1%"
+   },
+   "keyword": "511kΩ 0603",
+   "candidates": 11,
+   "choice": {
+    "lcsc": "C2930114",
+    "mpn": "FRC0603F5113TS",
+    "brand": "FOJAN",
+    "package": "0603",
+    "library": "extended",
+    "preferred": false,
+    "stock": 173459,
+    "price_1": 0.0016,
+    "category": "Chip Resistor - Surface Mount",
+    "describe": "-55℃~+155℃ 100mW 511kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+    "datasheet": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2308241009_FOJAN-FRC0603F5113TS_C2930114.pdf"
+   },
+   "runner_up": [
+    "C23194",
+    "C22369609",
+    "C403259"
+   ]
+  },
+  "kind=R|pkg=0603|tol=1%|value=80.6k": {
+   "spec": {
+    "kind": "R",
+    "value": "80.6k",
+    "pkg": "0603",
+    "tol": "1%"
+   },
+   "keyword": "80.6kΩ 0603",
+   "candidates": 21,
+   "choice": {
+    "lcsc": "C2933260",
+    "mpn": "FRC0603F8062TS",
+    "brand": "FOJAN",
+    "package": "0603",
+    "library": "extended",
+    "preferred": false,
+    "stock": 239003,
+    "price_1": 0.0015,
+    "category": "Chip Resistor - Surface Mount",
+    "describe": "-55℃~+155℃ 100mW 75V 80.6kΩ Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+    "datasheet": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2308241947_FOJAN-FRC0603F8062TS_C2933260.pdf"
+   },
+   "runner_up": [
+    "C482928",
+    "C103827",
+    "C2849087"
+   ]
+  },
+  "diel=X7R|kind=C|pkg=0603|value=100nF|volt=50V": {
+   "spec": {
+    "kind": "C",
+    "value": "100nF",
+    "pkg": "0603",
+    "diel": "X7R",
+    "volt": "50V"
+   },
+   "keyword": "100nF 0603",
+   "candidates": 126,
+   "choice": {
+    "lcsc": "C14663",
+    "mpn": "CC0603KRX7R9BB104",
+    "brand": "YAGEO",
+    "package": "0603",
+    "library": "basic",
+    "preferred": false,
+    "stock": 36916397,
+    "price_1": 0.0051,
+    "category": "Multilayer Ceramic Capacitors MLCC - SMD/SMT",
+    "describe": "100nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2211101700_YAGEO-CC0603KRX7R9BB104_C14663.pdf"
+   },
+   "runner_up": [
+    "C3012381",
+    "C30926",
+    "C149620"
+   ]
+  },
+  "diel=X7R|kind=C|pkg=0603|value=100nF|volt=25V": {
+   "spec": {
+    "kind": "C",
+    "value": "100nF",
+    "pkg": "0603",
+    "diel": "X7R",
+    "volt": "25V"
+   },
+   "keyword": "100nF 0603",
+   "candidates": 164,
+   "choice": {
+    "lcsc": "C14663",
+    "mpn": "CC0603KRX7R9BB104",
+    "brand": "YAGEO",
+    "package": "0603",
+    "library": "basic",
+    "preferred": false,
+    "stock": 36916397,
+    "price_1": 0.0051,
+    "category": "Multilayer Ceramic Capacitors MLCC - SMD/SMT",
+    "describe": "100nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2211101700_YAGEO-CC0603KRX7R9BB104_C14663.pdf"
+   },
+   "runner_up": [
+    "C3012381",
+    "C30926",
+    "C149620"
+   ]
+  },
+  "diel=X7R|kind=C|pkg=0603|value=33nF|volt=25V": {
+   "spec": {
+    "kind": "C",
+    "value": "33nF",
+    "pkg": "0603",
+    "diel": "X7R",
+    "volt": "25V"
+   },
+   "keyword": "33nF 0603",
+   "candidates": 30,
+   "choice": {
+    "lcsc": "C21117",
+    "mpn": "CL10B333KB8NNNC",
+    "brand": "Samsung Electro-Mechanics",
+    "package": "0603",
+    "library": "basic",
+    "preferred": false,
+    "stock": 810421,
+    "price_1": 0.0157,
+    "category": "Multilayer Ceramic Capacitors MLCC - SMD/SMT",
+    "describe": "33nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10B333KB8NNNC_C21117.pdf"
+   },
+   "runner_up": [
+    "C106856",
+    "C327162",
+    "C696862"
+   ]
+  },
+  "kind=R|pkg=0603|tol=1%|value=52.3k": {
+   "spec": {
+    "kind": "R",
+    "value": "52.3k",
+    "pkg": "0603",
+    "tol": "1%"
+   },
+   "keyword": "52.3kΩ 0603",
+   "candidates": 19,
+   "choice": {
+    "lcsc": "C23198",
+    "mpn": "0603WAF5232T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "library": "extended",
+    "preferred": false,
+    "stock": 194897,
+    "price_1": 0.0016,
+    "category": "Chip Resistor - Surface Mount",
+    "describe": "-55℃~+155℃ 100mW 52.3kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF5232T5E_C23198.pdf"
+   },
+   "runner_up": [
+    "C2933235",
+    "C22369875",
+    "C304764"
+   ]
+  },
+  "kind=R|pkg=0603|tol=1%|value=10k": {
+   "spec": {
+    "kind": "R",
+    "value": "10k",
+    "pkg": "0603",
+    "tol": "1%"
+   },
+   "keyword": "10kΩ 0603",
+   "candidates": 152,
+   "choice": {
+    "lcsc": "C25804",
+    "mpn": "0603WAF1002T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "library": "basic",
+    "preferred": false,
+    "stock": 48257089,
+    "price_1": 0.0017,
+    "category": "Chip Resistor - Surface Mount",
+    "describe": "-55℃~+155℃ 100mW 10kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf"
+   },
+   "runner_up": [
+    "C22356465",
+    "C177644",
+    "C2906982"
+   ]
+  },
+  "diel=X7R|kind=C|pkg=0805|value=22uF|volt=16V": {
+   "spec": {
+    "kind": "C",
+    "value": "22uF",
+    "pkg": "0805",
+    "diel": "X7R",
+    "volt": "16V"
+   },
+   "keyword": "22uF 0805",
+   "candidates": 38,
+   "choice": {
+    "lcsc": "C45783",
+    "mpn": "CL21A226MAQNNNE",
+    "brand": "Samsung Electro-Mechanics",
+    "package": "0805",
+    "library": "basic",
+    "preferred": false,
+    "stock": 4389036,
+    "price_1": 0.072,
+    "category": "Multilayer Ceramic Capacitors MLCC - SMD/SMT",
+    "describe": "22uF 25V X5R ±20% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL21A226MAQNNNE_C45783.pdf"
+   },
+   "runner_up": [
+    "C98190",
+    "C6119899",
+    "C7419435"
+   ]
+  },
+  "kind=R|pkg=0603|tol=1%|value=31.6k": {
+   "spec": {
+    "kind": "R",
+    "value": "31.6k",
+    "pkg": "0603",
+    "tol": "1%"
+   },
+   "keyword": "31.6kΩ 0603",
+   "candidates": 24,
+   "choice": {
+    "lcsc": "C25967",
+    "mpn": "0603WAF3162T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "library": "extended",
+    "preferred": false,
+    "stock": 204040,
+    "price_1": 0.0016,
+    "category": "Chip Resistor - Surface Mount",
+    "describe": "-55℃~+155℃ 100mW 31.6kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF3162T5E_C25967.pdf"
+   },
+   "runner_up": [
+    "C2933196",
+    "C185339",
+    "C403154"
+   ]
+  },
+  "diel=X7R|kind=C|pkg=0805|value=22uF|volt=10V": {
+   "spec": {
+    "kind": "C",
+    "value": "22uF",
+    "pkg": "0805",
+    "diel": "X7R",
+    "volt": "10V"
+   },
+   "keyword": "22uF 0805",
+   "candidates": 64,
+   "choice": {
+    "lcsc": "C45783",
+    "mpn": "CL21A226MAQNNNE",
+    "brand": "Samsung Electro-Mechanics",
+    "package": "0805",
+    "library": "basic",
+    "preferred": false,
+    "stock": 4389036,
+    "price_1": 0.072,
+    "category": "Multilayer Ceramic Capacitors MLCC - SMD/SMT",
+    "describe": "22uF 25V X5R ±20% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL21A226MAQNNNE_C45783.pdf"
+   },
+   "runner_up": [
+    "C907991",
+    "C53133025",
+    "C23692981"
+   ]
+  },
+  "diel=X7R|kind=C|pkg=0603|value=2.2uF|volt=10V": {
+   "spec": {
+    "kind": "C",
+    "value": "2.2uF",
+    "pkg": "0603",
+    "diel": "X7R",
+    "volt": "10V"
+   },
+   "keyword": "2.2uF 0603",
+   "candidates": 121,
+   "choice": {
+    "lcsc": "C23630",
+    "mpn": "CL10A225KO8NNNC",
+    "brand": "Samsung Electro-Mechanics",
+    "package": "0603",
+    "library": "basic",
+    "preferred": false,
+    "stock": 3193647,
+    "price_1": 0.0082,
+    "category": "Multilayer Ceramic Capacitors MLCC - SMD/SMT",
+    "describe": "16V 2.2uF X5R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10A225KO8NNNC_C23630.pdf"
+   },
+   "runner_up": [
+    "C513691",
+    "C99228",
+    "C43922"
+   ]
+  },
+  "diel=X7R|kind=C|pkg=0603|value=1uF|volt=10V": {
+   "spec": {
+    "kind": "C",
+    "value": "1uF",
+    "pkg": "0603",
+    "diel": "X7R",
+    "volt": "10V"
+   },
+   "keyword": "1uF 0603",
+   "candidates": 185,
+   "choice": {
+    "lcsc": "C15849",
+    "mpn": "CL10A105KB8NNNC",
+    "brand": "Samsung Electro-Mechanics",
+    "package": "0603",
+    "library": "basic",
+    "preferred": false,
+    "stock": 15796630,
+    "price_1": 0.0087,
+    "category": "Multilayer Ceramic Capacitors MLCC - SMD/SMT",
+    "describe": "1uF 50V X5R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10A105KB8NNNC_C15849.pdf"
+   },
+   "runner_up": [
+    "C29936",
+    "C5199872",
+    "C59782"
+   ]
+  },
+  "diel=X7R|kind=C|pkg=0603|value=4.7uF|volt=10V": {
+   "spec": {
+    "kind": "C",
+    "value": "4.7uF",
+    "pkg": "0603",
+    "diel": "X7R",
+    "volt": "10V"
+   },
+   "keyword": "4.7uF 0603",
+   "candidates": 90,
+   "choice": {
+    "lcsc": "C19666",
+    "mpn": "CL10A475KO8NNNC",
+    "brand": "Samsung Electro-Mechanics",
+    "package": "0603",
+    "library": "basic",
+    "preferred": false,
+    "stock": 3028537,
+    "price_1": 0.0138,
+    "category": "Multilayer Ceramic Capacitors MLCC - SMD/SMT",
+    "describe": "16V 4.7uF X5R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10A475KO8NNNC_C19666.pdf"
+   },
+   "runner_up": [
+    "C18185770",
+    "C48543608",
+    "C22399629"
+   ]
+  },
+  "kind=R|pkg=0603|tol=1%|value=232k": {
+   "spec": {
+    "kind": "R",
+    "value": "232k",
+    "pkg": "0603",
+    "tol": "1%"
+   },
+   "keyword": "232kΩ 0603",
+   "candidates": 13,
+   "choice": {
+    "lcsc": "C3000719",
+    "mpn": "FRC0603F2323TS",
+    "brand": "FOJAN",
+    "package": "0603",
+    "library": "extended",
+    "preferred": false,
+    "stock": 76100,
+    "price_1": 0.0017,
+    "category": "Chip Resistor - Surface Mount",
+    "describe": "-55℃~+155℃ 100mW 232kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+    "datasheet": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2308241947_FOJAN-FRC0603F2323TS_C3000719.pdf"
+   },
+   "runner_up": [
+    "C227719",
+    "C54102502",
+    "C22913"
+   ]
+  },
+  "kind=R|pkg=0603|tol=1%|value=100k": {
+   "spec": {
+    "kind": "R",
+    "value": "100k",
+    "pkg": "0603",
+    "tol": "1%"
+   },
+   "keyword": "100kΩ 0603",
+   "candidates": 107,
+   "choice": {
+    "lcsc": "C25803",
+    "mpn": "0603WAF1003T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "library": "basic",
+    "preferred": false,
+    "stock": 18635283,
+    "price_1": 0.002,
+    "category": "Chip Resistor - Surface Mount",
+    "describe": "-55℃~+155℃ 100kΩ 100mW 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1003T5E_C25803.pdf"
+   },
+   "runner_up": [
+    "C22369815",
+    "C2906980",
+    "C14675"
+   ]
+  },
+  "kind=R|pkg=0603|tol=1%|value=226k": {
+   "spec": {
+    "kind": "R",
+    "value": "226k",
+    "pkg": "0603",
+    "tol": "1%"
+   },
+   "keyword": "226kΩ 0603",
+   "candidates": 8,
+   "choice": {
+    "lcsc": "C103432",
+    "mpn": "RTT032263FTP",
+    "brand": "RALEC",
+    "package": "0603",
+    "library": "extended",
+    "preferred": false,
+    "stock": 43185,
+    "price_1": 0.0027,
+    "category": "Chip Resistor - Surface Mount",
+    "describe": "-55℃~+155℃ 100mW 226kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_RALEC-RTT032263FTP_C103432.pdf"
+   },
+   "runner_up": [
+    "C5713282",
+    "C321793",
+    "C33619"
+   ]
+  },
+  "kind=R|pkg=0603|tol=1%|value=19.6k": {
+   "spec": {
+    "kind": "R",
+    "value": "19.6k",
+    "pkg": "0603",
+    "tol": "1%"
+   },
+   "keyword": "19.6kΩ 0603",
+   "candidates": 16,
+   "choice": {
+    "lcsc": "C2933166",
+    "mpn": "FRC0603F1962TS",
+    "brand": "FOJAN",
+    "package": "0603",
+    "library": "extended",
+    "preferred": false,
+    "stock": 116598,
+    "price_1": 0.0017,
+    "category": "Chip Resistor - Surface Mount",
+    "describe": "-55℃~+155℃ 100mW 19.6kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+    "datasheet": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2308241103_FOJAN-FRC0603F1962TS_C2933166.pdf"
+   },
+   "runner_up": [
+    "C321774",
+    "C22898",
+    "C19626295"
+   ]
+  },
+  "kind=R|pkg=0603|tol=1%|value=75k": {
+   "spec": {
+    "kind": "R",
+    "value": "75k",
+    "pkg": "0603",
+    "tol": "1%"
+   },
+   "keyword": "75kΩ 0603",
+   "candidates": 39,
+   "choice": {
+    "lcsc": "C23242",
+    "mpn": "0603WAF7502T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "library": "basic",
+    "preferred": false,
+    "stock": 578346,
+    "price_1": 0.0015,
+    "category": "Chip Resistor - Surface Mount",
+    "describe": "-55℃~+155℃ 100mW 75V 75kΩ Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010100_UNI-ROYAL-Uniroyal-Elec-0603WAF7502T5E_C23242.pdf"
+   },
+   "runner_up": [
+    "C22369783",
+    "C2907067",
+    "C114636"
+   ]
+  },
+  "kind=R|pkg=0603|tol=1%|value=2.2k": {
+   "spec": {
+    "kind": "R",
+    "value": "2.2k",
+    "pkg": "0603",
+    "tol": "1%"
+   },
+   "keyword": "2.2kΩ 0603",
+   "candidates": 64,
+   "choice": {
+    "lcsc": "C4190",
+    "mpn": "0603WAF2201T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "library": "basic",
+    "preferred": false,
+    "stock": 4631350,
+    "price_1": 0.0015,
+    "category": "Chip Resistor - Surface Mount",
+    "describe": "-55℃~+155℃ 100mW 2.2kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010230_UNI-ROYAL-Uniroyal-Elec-0603WAF2201T5E_C4190.pdf"
+   },
+   "runner_up": [
+    "C22369817",
+    "C114662",
+    "C2907005"
+   ]
+  },
+  "diel=X7R|kind=C|pkg=0805|value=10uF|volt=10V": {
+   "spec": {
+    "kind": "C",
+    "value": "10uF",
+    "pkg": "0805",
+    "diel": "X7R",
+    "volt": "10V"
+   },
+   "keyword": "10uF 0805",
+   "candidates": 154,
+   "choice": {
+    "lcsc": "C15850",
+    "mpn": "CL21A106KAYNNNE",
+    "brand": "Samsung Electro-Mechanics",
+    "package": "0805",
+    "library": "basic",
+    "preferred": false,
+    "stock": 8979090,
+    "price_1": 0.0221,
+    "category": "Multilayer Ceramic Capacitors MLCC - SMD/SMT",
+    "describe": "10uF 25V X5R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL21A106KAYNNNE_C15850.pdf"
+   },
+   "runner_up": [
+    "C440198",
+    "C380347",
+    "C95841"
+   ]
+  },
+  "diel=X7R|kind=C|pkg=0402|value=4.7uF|volt=10V": {
+   "spec": {
+    "kind": "C",
+    "value": "4.7uF",
+    "pkg": "0402",
+    "diel": "X7R",
+    "volt": "10V"
+   },
+   "keyword": "4.7uF 0402",
+   "candidates": 32,
+   "choice": {
+    "lcsc": "C23733",
+    "mpn": "CL05A475MP5NRNC",
+    "brand": "Samsung Electro-Mechanics",
+    "package": "0402",
+    "library": "basic",
+    "preferred": false,
+    "stock": 3751977,
+    "price_1": 0.0063,
+    "category": "Multilayer Ceramic Capacitors MLCC - SMD/SMT",
+    "describe": "10V 4.7uF X5R ±20% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL05A475MP5NRNC_C23733.pdf"
+   },
+   "runner_up": [
+    "C368809",
+    "C56151821",
+    "C55777873"
+   ]
+  },
+  "kind=R|pkg=0603|tol=1%|value=33": {
+   "spec": {
+    "kind": "R",
+    "value": "33",
+    "pkg": "0603",
+    "tol": "1%"
+   },
+   "keyword": "33Ω 0603",
+   "candidates": 42,
+   "choice": {
+    "lcsc": "C23140",
+    "mpn": "0603WAF330JT5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "library": "basic",
+    "preferred": false,
+    "stock": 3912468,
+    "price_1": 0.0018,
+    "category": "Chip Resistor - Surface Mount",
+    "describe": "-55℃~+155℃ 100mW 33Ω 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF330JT5E_C23140.pdf"
+   },
+   "runner_up": [
+    "C22369788",
+    "C108661",
+    "C2909394"
+   ]
+  },
+  "kind=R|pkg=0603|tol=1%|value=1k": {
+   "spec": {
+    "kind": "R",
+    "value": "1k",
+    "pkg": "0603",
+    "tol": "1%"
+   },
+   "keyword": "1kΩ 0603",
+   "candidates": 139,
+   "choice": {
+    "lcsc": "C21190",
+    "mpn": "0603WAF1001T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "library": "basic",
+    "preferred": false,
+    "stock": 36666436,
+    "price_1": 0.0015,
+    "category": "Chip Resistor - Surface Mount",
+    "describe": "-55℃~+155℃ 100mW 1kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010130_UNI-ROYAL-Uniroyal-Elec-0603WAF1001T5E_C21190.pdf"
+   },
+   "runner_up": [
+    "C2907002",
+    "C22356461",
+    "C22548"
+   ]
+  },
+  "kind=R|pkg=0603|tol=1%|value=5.1k": {
+   "spec": {
+    "kind": "R",
+    "value": "5.1k",
+    "pkg": "0603",
+    "tol": "1%"
+   },
+   "keyword": "5.1kΩ 0603",
+   "candidates": 61,
+   "choice": {
+    "lcsc": "C23186",
+    "mpn": "0603WAF5101T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "library": "basic",
+    "preferred": false,
+    "stock": 14375484,
+    "price_1": 0.0015,
+    "category": "Chip Resistor - Surface Mount",
+    "describe": "-55℃~+155℃ 100mW 5.1kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF5101T5E_C23186.pdf"
+   },
+   "runner_up": [
+    "C22356467",
+    "C2907044",
+    "C105580"
+   ]
+  },
+  "kind=R|pkg=0603|tol=1%|value=1M": {
+   "spec": {
+    "kind": "R",
+    "value": "1M",
+    "pkg": "0603",
+    "tol": "1%"
+   },
+   "keyword": "1MΩ 0603",
+   "candidates": 66,
+   "choice": {
+    "lcsc": "C22935",
+    "mpn": "0603WAF1004T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "library": "basic",
+    "preferred": false,
+    "stock": 4956258,
+    "price_1": 0.0016,
+    "category": "Chip Resistor - Surface Mount",
+    "describe": "-55℃~+155℃ 100mW 1MΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010130_UNI-ROYAL-Uniroyal-Elec-0603WAF1004T5E_C22935.pdf"
+   },
+   "runner_up": [
+    "C2907003",
+    "C22356470",
+    "C105578"
+   ]
+  },
+  "diel=X7R|kind=C|pkg=0603|value=4.7nF|volt=50V": {
+   "spec": {
+    "kind": "C",
+    "value": "4.7nF",
+    "pkg": "0603",
+    "diel": "X7R",
+    "volt": "50V"
+   },
+   "keyword": "4.7nF 0603",
+   "candidates": 52,
+   "choice": {
+    "lcsc": "C53987",
+    "mpn": "0603B472K500NT",
+    "brand": "FH (Guangdong Fenghua Advanced Tech)",
+    "package": "0603",
+    "library": "basic",
+    "preferred": false,
+    "stock": 1110942,
+    "price_1": 0.0041,
+    "category": "Multilayer Ceramic Capacitors MLCC - SMD/SMT",
+    "describe": "4.7nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0603B472K500NT_C53987.pdf"
+   },
+   "runner_up": [
+    "C106218",
+    "C115060",
+    "C376837"
+   ]
+  },
+  "kind=R|pkg=0603|tol=1%|value=27": {
+   "spec": {
+    "kind": "R",
+    "value": "27",
+    "pkg": "0603",
+    "tol": "1%"
+   },
+   "keyword": "27Ω 0603",
+   "candidates": 23,
+   "choice": {
+    "lcsc": "C25190",
+    "mpn": "0603WAF270JT5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "library": "extended",
+    "preferred": true,
+    "stock": 635612,
+    "price_1": 0.0017,
+    "category": "Chip Resistor - Surface Mount",
+    "describe": "-55℃~+155℃ 100mW 27Ω 75V Thick Film Resistor ±1% ±200ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2205311845_UNI-ROYAL-Uniroyal-Elec-0603WAF270JT5E_C25190.pdf"
+   },
+   "runner_up": [
+    "C844545",
+    "C2907021",
+    "C49653628"
+   ]
+  },
+  "kind=R|pkg=0603|tol=1%|value=22k": {
+   "spec": {
+    "kind": "R",
+    "value": "22k",
+    "pkg": "0603",
+    "tol": "1%"
+   },
+   "keyword": "22kΩ 0603",
+   "candidates": 47,
+   "choice": {
+    "lcsc": "C31850",
+    "mpn": "0603WAF2202T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "library": "basic",
+    "preferred": false,
+    "stock": 1639600,
+    "price_1": 0.0027,
+    "category": "Chip Resistor - Surface Mount",
+    "describe": "-55℃~+155℃ 100mW 22kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010030_UNI-ROYAL-Uniroyal-Elec-0603WAF2202T5E_C31850.pdf"
+   },
+   "runner_up": [
+    "C22356459",
+    "C114065",
+    "C2907015"
+   ]
+  },
+  "kind=R|pkg=0603|tol=1%|value=33k": {
+   "spec": {
+    "kind": "R",
+    "value": "33k",
+    "pkg": "0603",
+    "tol": "1%"
+   },
+   "keyword": "33kΩ 0603",
+   "candidates": 45,
+   "choice": {
+    "lcsc": "C4216",
+    "mpn": "0603WAF3302T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "library": "basic",
+    "preferred": false,
+    "stock": 2184509,
+    "price_1": 0.0018,
+    "category": "Chip Resistor - Surface Mount",
+    "describe": "-55℃~+155℃ 100mW 33kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010230_UNI-ROYAL-Uniroyal-Elec-0603WAF3302T5E_C4216.pdf"
+   },
+   "runner_up": [
+    "C126359",
+    "C22369818",
+    "C2907028"
+   ]
+  },
+  "kind=R|pkg=0603|tol=1%|value=180": {
+   "spec": {
+    "kind": "R",
+    "value": "180",
+    "pkg": "0603",
+    "tol": "1%"
+   },
+   "keyword": "180Ω 0603",
+   "candidates": 26,
+   "choice": {
+    "lcsc": "C22828",
+    "mpn": "0603WAF1800T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "library": "extended",
+    "preferred": true,
+    "stock": 2064419,
+    "price_1": 0.0015,
+    "category": "Chip Resistor - Surface Mount",
+    "describe": "-55℃~+155℃ 100mW 180Ω 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010130_UNI-ROYAL-Uniroyal-Elec-0603WAF1800T5E_C22828.pdf"
+   },
+   "runner_up": [
+    "C2907000",
+    "C286574",
+    "C137786"
+   ]
+  },
+  "kind=R|pkg=0603|tol=1%|value=220": {
+   "spec": {
+    "kind": "R",
+    "value": "220",
+    "pkg": "0603",
+    "tol": "1%"
+   },
+   "keyword": "220Ω 0603",
+   "candidates": 48,
+   "choice": {
+    "lcsc": "C22962",
+    "mpn": "0603WAF2200T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "library": "basic",
+    "preferred": false,
+    "stock": 3254013,
+    "price_1": 0.0016,
+    "category": "Chip Resistor - Surface Mount",
+    "describe": "-55℃~+155℃ 100mW 220Ω 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010130_UNI-ROYAL-Uniroyal-Elec-0603WAF2200T5E_C22962.pdf"
+   },
+   "runner_up": [
+    "C22369797",
+    "C54920883",
+    "C2907014"
+   ]
+  },
+  "kind=R|pkg=0603|tol=1%|value=330": {
+   "spec": {
+    "kind": "R",
+    "value": "330",
+    "pkg": "0603",
+    "tol": "1%"
+   },
+   "keyword": "330Ω 0603",
+   "candidates": 55,
+   "choice": {
+    "lcsc": "C23138",
+    "mpn": "0603WAF3300T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "library": "basic",
+    "preferred": false,
+    "stock": 2287197,
+    "price_1": 0.0014,
+    "category": "Chip Resistor - Surface Mount",
+    "describe": "-55℃~+155℃ 100mW 330Ω 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF3300T5E_C23138.pdf"
+   },
+   "runner_up": [
+    "C105881",
+    "C2933198",
+    "C22369801"
+   ]
+  },
+  "kind=R|pkg=0603|tol=1%|value=100": {
+   "spec": {
+    "kind": "R",
+    "value": "100",
+    "pkg": "0603",
+    "tol": "1%"
+   },
+   "keyword": "100Ω 0603",
+   "candidates": 101,
+   "choice": {
+    "lcsc": "C22775",
+    "mpn": "0603WAF1000T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "library": "basic",
+    "preferred": false,
+    "stock": 12250603,
+    "price_1": 0.0016,
+    "category": "Chip Resistor - Surface Mount",
+    "describe": "-55℃~+155℃ 100mW 100Ω 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2411221126_UNI-ROYAL-Uniroyal-Elec-0603WAF1000T5E_C22775.pdf"
+   },
+   "runner_up": [
+    "C22369795",
+    "C2906981",
+    "C105588"
+   ]
+  },
+  "kind=R|pkg=0603|tc=25ppm|tol=0.1%|value=3.92k": {
+   "spec": {
+    "kind": "R",
+    "value": "3.92k",
+    "pkg": "0603",
+    "tol": "0.1%",
+    "tc": "25ppm"
+   },
+   "keyword": "3.92kΩ 0603 ±0.1%",
+   "candidates": 4,
+   "choice": {
+    "lcsc": "C728591",
+    "mpn": "RT0603BRD073K92L",
+    "brand": "YAGEO",
+    "package": "0603",
+    "library": "extended",
+    "preferred": false,
+    "stock": 12218,
+    "price_1": 0.0339,
+    "category": "Chip Resistor - Surface Mount",
+    "describe": "-55℃~+155℃ 100mW 3.92kΩ 75V Thin Film Resistor ±0.1% ±25ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+    "datasheet": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_YAGEO-RT0603BRD073K92L_C728591.pdf"
+   },
+   "runner_up": [
+    "C705716",
+    "C19687716",
+    "C4168160"
+   ]
+  },
+  "kind=R|pkg=0603|tc=25ppm|tol=0.1%|value=49.9": {
+   "spec": {
+    "kind": "R",
+    "value": "49.9",
+    "pkg": "0603",
+    "tol": "0.1%",
+    "tc": "25ppm"
+   },
+   "keyword": "49.9Ω 0603 ±0.1%",
+   "candidates": 10,
+   "choice": {
+    "lcsc": "C478883",
+    "mpn": "PTFR0603B49R9P9",
+    "brand": "RESI",
+    "package": "0603",
+    "library": "extended",
+    "preferred": false,
+    "stock": 79296,
+    "price_1": 0.0395,
+    "category": "Chip Resistor - Surface Mount",
+    "describe": "-55℃~+125℃ 100V 100mW 49.9Ω Thin Film Resistor ±0.1% ±25ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+    "datasheet": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2405061537_RESI-PTFR0603B49R9P9_C478883.pdf"
+   },
+   "runner_up": [
+    "C491137",
+    "C861434",
+    "C657322"
+   ]
+  },
+  "diel=C0G|kind=C|pkg=0603|value=22pF|volt=50V": {
+   "spec": {
+    "kind": "C",
+    "value": "22pF",
+    "pkg": "0603",
+    "diel": "C0G",
+    "volt": "50V"
+   },
+   "keyword": "22pF 0603",
+   "candidates": 49,
+   "choice": {
+    "lcsc": "C1653",
+    "mpn": "CL10C220JB8NNNC",
+    "brand": "Samsung Electro-Mechanics",
+    "package": "0603",
+    "library": "basic",
+    "preferred": false,
+    "stock": 2418403,
+    "price_1": 0.0078,
+    "category": "Multilayer Ceramic Capacitors MLCC - SMD/SMT",
+    "describe": "22pF 50V C0G ±5% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10C220JB8NNNC_C1653.pdf"
+   },
+   "runner_up": [
+    "C105620",
+    "C7419421",
+    "C525244"
+   ]
+  },
+  "diel=C0G|kind=C|pkg=0603|value=68pF|volt=50V": {
+   "spec": {
+    "kind": "C",
+    "value": "68pF",
+    "pkg": "0603",
+    "diel": "C0G",
+    "volt": "50V"
+   },
+   "keyword": "68pF 0603",
+   "candidates": 29,
+   "choice": {
+    "lcsc": "C28262",
+    "mpn": "CL10C680JB8NNNC",
+    "brand": "Samsung Electro-Mechanics",
+    "package": "0603",
+    "library": "extended",
+    "preferred": true,
+    "stock": 93277,
+    "price_1": 0.0153,
+    "category": "Multilayer Ceramic Capacitors MLCC - SMD/SMT",
+    "describe": "50V 68pF C0G ±5% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10C680JB8NNNC_C28262.pdf"
+   },
+   "runner_up": [
+    "C62782",
+    "C1680",
+    "C18220915"
+   ]
+  },
+  "kind=R|pkg=0603|tol=1%|value=120": {
+   "spec": {
+    "kind": "R",
+    "value": "120",
+    "pkg": "0603",
+    "tol": "1%"
+   },
+   "keyword": "120Ω 0603",
+   "candidates": 50,
+   "choice": {
+    "lcsc": "C22787",
+    "mpn": "0603WAF1200T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "library": "basic",
+    "preferred": false,
+    "stock": 2399532,
+    "price_1": 0.0018,
+    "category": "Chip Resistor - Surface Mount",
+    "describe": "-55℃~+155℃ 100mW 120Ω 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010130_UNI-ROYAL-Uniroyal-Elec-0603WAF1200T5E_C22787.pdf"
+   },
+   "runner_up": [
+    "C114640",
+    "C22356451",
+    "C54920849"
+   ]
+  },
+  "kind=R|pkg=0603|tc=25ppm|tol=0.1%|value=499": {
+   "spec": {
+    "kind": "R",
+    "value": "499",
+    "pkg": "0603",
+    "tol": "0.1%",
+    "tc": "25ppm"
+   },
+   "keyword": "499Ω 0603 ±0.1%",
+   "candidates": 7,
+   "choice": {
+    "lcsc": "C478882",
+    "mpn": "PTFR0603B499RP9",
+    "brand": "RESI",
+    "package": "0603",
+    "library": "extended",
+    "preferred": false,
+    "stock": 52242,
+    "price_1": 0.1008,
+    "category": "Chip Resistor - Surface Mount",
+    "describe": "-55℃~+125℃ 100V 100mW 499Ω Thin Film Resistor ±0.1% ±25ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+    "datasheet": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2405061537_RESI-PTFR0603B499RP9_C478882.pdf"
+   },
+   "runner_up": [
+    "C2889161",
+    "C2692819",
+    "C666886"
+   ]
+  },
+  "kind=R|pkg=0603|tc=25ppm|tol=0.1%|value=1k": {
+   "spec": {
+    "kind": "R",
+    "value": "1k",
+    "pkg": "0603",
+    "tol": "0.1%",
+    "tc": "25ppm"
+   },
+   "keyword": "1kΩ 0603 ±0.1%",
+   "candidates": 31,
+   "choice": {
+    "lcsc": "C110776",
+    "mpn": "RT0603BRD071KL",
+    "brand": "YAGEO",
+    "package": "0603",
+    "library": "extended",
+    "preferred": false,
+    "stock": 983264,
+    "price_1": 0.028,
+    "category": "Chip Resistor - Surface Mount",
+    "describe": "-55℃~+155℃ 100mW 1kΩ 75V Thin Film Resistor ±0.1% ±25ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_1811082117_YAGEO-RT0603BRD071KL_C110776.pdf"
+   },
+   "runner_up": [
+    "C394536",
+    "C54973933",
+    "C309080"
+   ]
+  },
+  "diel=X7R|kind=C|pkg=0603|value=150nF|volt=25V": {
+   "spec": {
+    "kind": "C",
+    "value": "150nF",
+    "pkg": "0603",
+    "diel": "X7R",
+    "volt": "25V"
+   },
+   "keyword": "150nF 0603",
+   "candidates": 18,
+   "choice": {
+    "lcsc": "C513735",
+    "mpn": "CC0603KRX7R9BB154",
+    "brand": "YAGEO",
+    "package": "0603",
+    "library": "extended",
+    "preferred": false,
+    "stock": 363612,
+    "price_1": 0.0097,
+    "category": "Multilayer Ceramic Capacitors MLCC - SMD/SMT",
+    "describe": "150nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+    "datasheet": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2004231434_YAGEO-CC0603KRX7R9BB154_C513735.pdf"
+   },
+   "runner_up": [
+    "C282674",
+    "C5254680",
+    "C36911394"
+   ]
+  },
+  "kind=R|pkg=0603|tc=25ppm|tol=0.1%|value=10k": {
+   "spec": {
+    "kind": "R",
+    "value": "10k",
+    "pkg": "0603",
+    "tol": "0.1%",
+    "tc": "25ppm"
+   },
+   "keyword": "10kΩ 0603 ±0.1%",
+   "candidates": 33,
+   "choice": {
+    "lcsc": "C95204",
+    "mpn": "RT0603BRD0710KL",
+    "brand": "YAGEO",
+    "package": "0603",
+    "library": "extended",
+    "preferred": false,
+    "stock": 1840922,
+    "price_1": 0.0236,
+    "category": "Chip Resistor - Surface Mount",
+    "describe": "-55℃~+155℃ 100mW 10kΩ 75V Thin Film Resistor ±0.1% ±25ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+    "datasheet": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/1811082117_YAGEO-RT0603BRD0710KL_C95204.pdf"
+   },
+   "runner_up": [
+    "C309083",
+    "C394535",
+    "C667034"
+   ]
+  },
+  "kind=R|pkg=0603|tc=25ppm|tol=0.1%|value=4.02k": {
+   "spec": {
+    "kind": "R",
+    "value": "4.02k",
+    "pkg": "0603",
+    "tol": "0.1%",
+    "tc": "25ppm"
+   },
+   "keyword": "4.02kΩ 0603 ±0.1%",
+   "candidates": 2,
+   "choice": {
+    "lcsc": "C491130",
+    "mpn": "ERA3AEB4021V",
+    "brand": "PANASONIC",
+    "package": "0603",
+    "library": "extended",
+    "preferred": false,
+    "stock": 19582,
+    "price_1": 0.0779,
+    "category": "Chip Resistor - Surface Mount",
+    "describe": "-55℃~+155℃ 100mW 4.02kΩ 75V Thin Film Resistor ±0.1% ±25ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+    "datasheet": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2004071109_PANASONIC-ERA3AEB4021V_C491130.pdf"
+   },
+   "runner_up": [
+    "C705781"
+   ]
+  },
+  "diel=C0G|kind=C|pkg=0603|value=2.2nF|volt=50V": {
+   "spec": {
+    "kind": "C",
+    "value": "2.2nF",
+    "pkg": "0603",
+    "diel": "C0G",
+    "volt": "50V"
+   },
+   "keyword": "2.2nF 0603",
+   "candidates": 21,
+   "choice": {
+    "lcsc": "C107043",
+    "mpn": "CC0603JRNPO9BN222",
+    "brand": "YAGEO",
+    "package": "0603",
+    "library": "extended",
+    "preferred": false,
+    "stock": 191201,
+    "price_1": 0.0125,
+    "category": "Multilayer Ceramic Capacitors MLCC - SMD/SMT",
+    "describe": "2.2nF 50V NP0 ±5% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_YAGEO-CC0603JRNPO9BN222_C107043.pdf"
+   },
+   "runner_up": [
+    "C77033",
+    "C2991172",
+    "C296055"
+   ]
+  },
+  "kind=R|pkg=0603|tc=25ppm|tol=0.1%|value=60.4k": {
+   "spec": {
+    "kind": "R",
+    "value": "60.4k",
+    "pkg": "0603",
+    "tol": "0.1%",
+    "tc": "25ppm"
+   },
+   "keyword": "60.4kΩ 0603 ±0.1%",
+   "candidates": 4,
+   "choice": {
+    "lcsc": "C861495",
+    "mpn": "RT0603BRD0760K4L",
+    "brand": "YAGEO",
+    "package": "0603",
+    "library": "extended",
+    "preferred": false,
+    "stock": 6587,
+    "price_1": 0.0321,
+    "category": "Chip Resistor - Surface Mount",
+    "describe": "-55℃~+155℃ 100mW 60.4kΩ 75V Thin Film Resistor ±0.1% ±25ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+    "datasheet": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2204261415_YAGEO-RT0603BRD0760K4L_C861495.pdf"
+   },
+   "runner_up": [
+    "C491143",
+    "C2692802",
+    "C19691672"
+   ]
+  },
+  "kind=R|pkg=0603|tc=25ppm|tol=0.1%|value=453": {
+   "spec": {
+    "kind": "R",
+    "value": "453",
+    "pkg": "0603",
+    "tol": "0.1%",
+    "tc": "25ppm"
+   },
+   "keyword": "453Ω 0603 ±0.1%",
+   "candidates": 1,
+   "choice": {
+    "lcsc": "C666881",
+    "mpn": "TD03G4530BT",
+    "brand": "FH (Guangdong Fenghua Advanced Tech)",
+    "package": "0603",
+    "library": "extended",
+    "preferred": false,
+    "stock": 2108,
+    "price_1": 0.0241,
+    "category": "Chip Resistor - Surface Mount",
+    "describe": "-55℃~+155℃ 100mW 453Ω 50V Thin Film Resistor ±0.1% ±25ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+    "datasheet": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_FH--Guangdong-Fenghua-Advanced-Tech-TD03G4530BT_C666881.pdf"
+   },
+   "runner_up": []
+  },
+  "kind=R|pkg=0603|tol=1%|value=511": {
+   "spec": {
+    "kind": "R",
+    "value": "511",
+    "pkg": "0603",
+    "tol": "1%"
+   },
+   "keyword": "511Ω 0603",
+   "candidates": 14,
+   "choice": {
+    "lcsc": "C403256",
+    "mpn": "ERJ3EKF5110V",
+    "brand": "PANASONIC",
+    "package": "0603",
+    "library": "extended",
+    "preferred": false,
+    "stock": 28146,
+    "price_1": 0.0053,
+    "category": "Chip Resistor - Surface Mount",
+    "describe": "-55℃~+155℃ 100mW 511Ω 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+    "datasheet": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_PANASONIC-ERJ3EKF5110V_C403256.pdf"
+   },
+   "runner_up": [
+    "C23195",
+    "C137703",
+    "C844177"
+   ]
+  },
+  "kind=R|pkg=0805|tc=25ppm|tol=0.1%|value=49.9": {
+   "spec": {
+    "kind": "R",
+    "value": "49.9",
+    "pkg": "0805",
+    "tol": "0.1%",
+    "tc": "25ppm"
+   },
+   "keyword": "49.9Ω 0805 ±0.1%",
+   "candidates": 7,
+   "choice": {
+    "lcsc": "C479104",
+    "mpn": "PTFR0805B49R9P9",
+    "brand": "RESI",
+    "package": "0805",
+    "library": "extended",
+    "preferred": false,
+    "stock": 83422,
+    "price_1": 0.0643,
+    "category": "Chip Resistor - Surface Mount",
+    "describe": "-55℃~+125℃ 130mW 150V 49.9Ω Thin Film Resistor ±0.1% ±25ppm/℃ 0805 Chip Resistor - Surface Mount ROHS",
+    "datasheet": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2405061537_RESI-PTFR0805B49R9P9_C479104.pdf"
+   },
+   "runner_up": [
+    "C2828715",
+    "C865524",
+    "C21571496"
+   ]
+  },
+  "kind=R|pkg=0805|tol=1%|value=49.9": {
+   "spec": {
+    "kind": "R",
+    "value": "49.9",
+    "pkg": "0805",
+    "tol": "1%"
+   },
+   "keyword": "49.9Ω 0805",
+   "candidates": 32,
+   "choice": {
+    "lcsc": "C17720",
+    "mpn": "0805W8F499JT5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0805",
+    "library": "basic",
+    "preferred": false,
+    "stock": 412267,
+    "price_1": 0.0063,
+    "category": "Chip Resistor - Surface Mount",
+    "describe": "-55℃~+155℃ 125mW 150V 49.9Ω Thick Film Resistor ±1% ±100ppm/℃ 0805 Chip Resistor - Surface Mount ROHS",
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010200_UNI-ROYAL-Uniroyal-Elec-0805W8F499JT5E_C17720.pdf"
+   },
+   "runner_up": [
+    "C479104",
+    "C132320",
+    "C4088942"
+   ]
+  },
+  "kind=R|pkg=1206|tol=1%|value=49.9": {
+   "spec": {
+    "kind": "R",
+    "value": "49.9",
+    "pkg": "1206",
+    "tol": "1%"
+   },
+   "keyword": "49.9Ω 1206",
+   "candidates": 23,
+   "choice": {
+    "lcsc": "C2907389",
+    "mpn": "FRC1206F49R9TS",
+    "brand": "FOJAN",
+    "package": "1206",
+    "library": "extended",
+    "preferred": false,
+    "stock": 104322,
+    "price_1": 0.0048,
+    "category": "Chip Resistor - Surface Mount",
+    "describe": "-55℃~+155℃ 200V 250mW 49.9Ω Thick Film Resistor ±1% ±100ppm/℃ 1206 Chip Resistor - Surface Mount ROHS",
+    "datasheet": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2308241947_FOJAN-FRC1206F49R9TS_C2907389.pdf"
+   },
+   "runner_up": [
+    "C18018",
+    "C246049",
+    "C479116"
+   ]
+  },
+  "kind=R|pkg=0603|tc=25ppm|tol=0.1%|value=1M": {
+   "spec": {
+    "kind": "R",
+    "value": "1M",
+    "pkg": "0603",
+    "tol": "0.1%",
+    "tc": "25ppm"
+   },
+   "keyword": "1MΩ 0603 ±0.1%",
+   "candidates": 8,
+   "choice": {
+    "lcsc": "C335092",
+    "mpn": "ARG03BTC1004",
+    "brand": "Viking Tech",
+    "package": "0603",
+    "library": "extended",
+    "preferred": false,
+    "stock": 85729,
+    "price_1": 0.0254,
+    "category": "Chip Resistor - Surface Mount",
+    "describe": "-55℃~+155℃ 100mW 1MΩ 75V Thin Film Resistor ±0.1% ±25ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Viking-Tech-ARG03BTC1004_C335092.pdf"
+   },
+   "runner_up": [
+    "C2989464",
+    "C326730",
+    "C318138"
+   ]
+  },
+  "kind=R|pkg=0603|tc=25ppm|tol=0.1%|value=499k": {
+   "spec": {
+    "kind": "R",
+    "value": "499k",
+    "pkg": "0603",
+    "tol": "0.1%",
+    "tc": "25ppm"
+   },
+   "keyword": "499kΩ 0603 ±0.1%",
+   "candidates": 4,
+   "choice": {
+    "lcsc": "C515607",
+    "mpn": "RT0603BRD07499KL",
+    "brand": "YAGEO",
+    "package": "0603",
+    "library": "extended",
+    "preferred": false,
+    "stock": 84552,
+    "price_1": 0.0406,
+    "category": "Chip Resistor - Surface Mount",
+    "describe": "-55℃~+155℃ 100mW 499kΩ 75V Thin Film Resistor ±0.1% ±25ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+    "datasheet": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2312081802_YAGEO-RT0603BRD07499KL_C515607.pdf"
+   },
+   "runner_up": [
+    "C667226",
+    "C4235241",
+    "C2828639"
+   ]
+  },
+  "diel=C0G|kind=C|pkg=0603|value=12pF|volt=50V": {
+   "spec": {
+    "kind": "C",
+    "value": "12pF",
+    "pkg": "0603",
+    "diel": "C0G",
+    "volt": "50V"
+   },
+   "keyword": "12pF 0603",
+   "candidates": 32,
+   "choice": {
+    "lcsc": "C38523",
+    "mpn": "CL10C120JB8NNNC",
+    "brand": "Samsung Electro-Mechanics",
+    "package": "0603",
+    "library": "basic",
+    "preferred": false,
+    "stock": 723720,
+    "price_1": 0.0127,
+    "category": "Multilayer Ceramic Capacitors MLCC - SMD/SMT",
+    "describe": "12pF 50V C0G ±5% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10C120JB8NNNC_C38523.pdf"
+   },
+   "runner_up": [
+    "C107034",
+    "C5137591",
+    "C376767"
+   ]
+  },
+  "diel=C0G|kind=C|pkg=0603|value=6.8pF|volt=50V": {
+   "spec": {
+    "kind": "C",
+    "value": "6.8pF",
+    "pkg": "0603",
+    "diel": "C0G",
+    "volt": "50V"
+   },
+   "keyword": "6.8pF 0603",
+   "candidates": 24,
+   "choice": {
+    "lcsc": "C1679",
+    "mpn": "0603CG6R8C500NT",
+    "brand": "FH (Guangdong Fenghua Advanced Tech)",
+    "package": "0603",
+    "library": "extended",
+    "preferred": true,
+    "stock": 154883,
+    "price_1": 0.0041,
+    "category": "Multilayer Ceramic Capacitors MLCC - SMD/SMT",
+    "describe": "50V 6.8pF C0G 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_FH--Guangdong-Fenghua-Advanced-Tech-0603CG6R8C500NT_C1679.pdf"
+   },
+   "runner_up": [
+    "C318672",
+    "C282251",
+    "C519114"
+   ]
+  },
+  "kind=R|pkg=0603|tc=25ppm|tol=0.1%|value=634": {
+   "spec": {
+    "kind": "R",
+    "value": "634",
+    "pkg": "0603",
+    "tol": "0.1%",
+    "tc": "25ppm"
+   },
+   "keyword": "634Ω 0603 ±0.1%",
+   "candidates": 2,
+   "choice": {
+    "lcsc": "C861505",
+    "mpn": "RT0603BRD07634RL",
+    "brand": "YAGEO",
+    "package": "0603",
+    "library": "extended",
+    "preferred": false,
+    "stock": 804,
+    "price_1": 0.0288,
+    "category": "Chip Resistor - Surface Mount",
+    "describe": "-55℃~+155℃ 100mW 634Ω 75V Thin Film Resistor ±0.1% ±25ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+    "datasheet": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2311211102_YAGEO-RT0603BRD07634RL_C861505.pdf"
+   },
+   "runner_up": [
+    "C2684567"
+   ]
+  },
+  "kind=R|pkg=0603|tc=25ppm|tol=0.1%|value=402": {
+   "spec": {
+    "kind": "R",
+    "value": "402",
+    "pkg": "0603",
+    "tol": "0.1%",
+    "tc": "25ppm"
+   },
+   "keyword": "402Ω 0603 ±0.1%",
+   "candidates": 2,
+   "choice": {
+    "lcsc": "C666875",
+    "mpn": "TD03G4020BT",
+    "brand": "FH (Guangdong Fenghua Advanced Tech)",
+    "package": "0603",
+    "library": "extended",
+    "preferred": false,
+    "stock": 2505,
+    "price_1": 0.0257,
+    "category": "Chip Resistor - Surface Mount",
+    "describe": "-55℃~+155℃ 100mW 402Ω 50V Thin Film Resistor ±0.1% ±25ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+    "datasheet": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_FH--Guangdong-Fenghua-Advanced-Tech-TD03G4020BT_C666875.pdf"
+   },
+   "runner_up": [
+    "C2683044"
+   ]
+  },
+  "kind=R|pkg=0603|tol=1%|value=604": {
+   "spec": {
+    "kind": "R",
+    "value": "604",
+    "pkg": "0603",
+    "tol": "1%"
+   },
+   "keyword": "604Ω 0603",
+   "candidates": 17,
+   "choice": {
+    "lcsc": "C2930123",
+    "mpn": "FRC0603F6040TS",
+    "brand": "FOJAN",
+    "package": "0603",
+    "library": "extended",
+    "preferred": false,
+    "stock": 363535,
+    "price_1": 0.0016,
+    "category": "Chip Resistor - Surface Mount",
+    "describe": "-55℃~+155℃ 100mW 604Ω 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+    "datasheet": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2308241009_FOJAN-FRC0603F6040TS_C2930123.pdf"
+   },
+   "runner_up": [
+    "C32183",
+    "C403294",
+    "C165741"
+   ]
+  },
+  "kind=R|pkg=0603|tc=25ppm|tol=0.1%|value=24.9": {
+   "spec": {
+    "kind": "R",
+    "value": "24.9",
+    "pkg": "0603",
+    "tol": "0.1%",
+    "tc": "25ppm"
+   },
+   "keyword": "24.9Ω 0603 ±0.1%",
+   "candidates": 4,
+   "choice": {
+    "lcsc": "C319733",
+    "mpn": "AR03BTCX24R9",
+    "brand": "Viking Tech",
+    "package": "0603",
+    "library": "extended",
+    "preferred": false,
+    "stock": 9318,
+    "price_1": 0.035,
+    "category": "Chip Resistor - Surface Mount",
+    "describe": "-55℃~+155℃ 100mW 24.9Ω Thin Film Resistor ±0.1% ±25ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+    "datasheet": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_Viking-Tech-AR03BTCX24R9_C319733.pdf"
+   },
+   "runner_up": [
+    "C2961437",
+    "C136966",
+    "C855740"
+   ]
+  },
+  "kind=R|pkg=0603|tc=25ppm|tol=0.1%|value=5.62k": {
+   "spec": {
+    "kind": "R",
+    "value": "5.62k",
+    "pkg": "0603",
+    "tol": "0.1%",
+    "tc": "25ppm"
+   },
+   "keyword": "5.62kΩ 0603 ±0.1%",
+   "candidates": 6,
+   "choice": {
+    "lcsc": "C705789",
+    "mpn": "RT0603BRD075K62L",
+    "brand": "YAGEO",
+    "package": "0603",
+    "library": "extended",
+    "preferred": false,
+    "stock": 16358,
+    "price_1": 0.0337,
+    "category": "Chip Resistor - Surface Mount",
+    "describe": "-55℃~+155℃ 100mW 5.62kΩ 75V Thin Film Resistor ±0.1% ±25ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+    "datasheet": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2007211510_YAGEO-RT0603BRD075K62L_C705789.pdf"
+   },
+   "runner_up": [
+    "C855916",
+    "C2074661",
+    "C5889719"
+   ]
+  },
+  "kind=R|pkg=0603|tc=25ppm|tol=0.1%|value=4.42k": {
+   "spec": {
+    "kind": "R",
+    "value": "4.42k",
+    "pkg": "0603",
+    "tol": "0.1%",
+    "tc": "25ppm"
+   },
+   "keyword": "4.42kΩ 0603 ±0.1%",
+   "candidates": 4,
+   "choice": {
+    "lcsc": "C861442",
+    "mpn": "RT0603BRD074K42L",
+    "brand": "YAGEO",
+    "package": "0603",
+    "library": "extended",
+    "preferred": false,
+    "stock": 5447,
+    "price_1": 0.0298,
+    "category": "Chip Resistor - Surface Mount",
+    "describe": "-55℃~+155℃ 100mW 4.42kΩ 75V Thin Film Resistor ±0.1% ±25ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+    "datasheet": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2203031730_YAGEO-RT0603BRD074K42L_C861442.pdf"
+   },
+   "runner_up": [
+    "C4132800",
+    "C2075687",
+    "C47115881"
+   ]
+  },
+  "kind=R|pkg=0603|tol=1%|value=200": {
+   "spec": {
+    "kind": "R",
+    "value": "200",
+    "pkg": "0603",
+    "tol": "1%"
+   },
+   "keyword": "200Ω 0603",
+   "candidates": 58,
+   "choice": {
+    "lcsc": "C8218",
+    "mpn": "0603WAF2000T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "library": "basic",
+    "preferred": false,
+    "stock": 1665038,
+    "price_1": 0.0019,
+    "category": "Chip Resistor - Surface Mount",
+    "describe": "-55℃~+155℃ 100mW 200Ω 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0603WAF2000T5E_C8218.pdf"
+   },
+   "runner_up": [
+    "C114664",
+    "C2907010",
+    "C22369809"
+   ]
+  },
+  "kind=R|pkg=0603|tol=1%|value=2.7k": {
+   "spec": {
+    "kind": "R",
+    "value": "2.7k",
+    "pkg": "0603",
+    "tol": "1%"
+   },
+   "keyword": "2.7kΩ 0603",
+   "candidates": 44,
+   "choice": {
+    "lcsc": "C13167",
+    "mpn": "0603WAF2701T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "library": "basic",
+    "preferred": false,
+    "stock": 1005205,
+    "price_1": 0.0017,
+    "category": "Chip Resistor - Surface Mount",
+    "describe": "-55℃~+155℃ 100mW 2.7kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0603WAF2701T5E_C13167.pdf"
+   },
+   "runner_up": [
+    "C2907008",
+    "C22356458",
+    "C114612"
+   ]
+  },
+  "diel=X7R|kind=C|pkg=0603|value=220nF|volt=25V": {
+   "spec": {
+    "kind": "C",
+    "value": "220nF",
+    "pkg": "0603",
+    "diel": "X7R",
+    "volt": "25V"
+   },
+   "keyword": "220nF 0603",
+   "candidates": 50,
+   "choice": {
+    "lcsc": "C21120",
+    "mpn": "CL10B224KA8NNNC",
+    "brand": "Samsung Electro-Mechanics",
+    "package": "0603",
+    "library": "basic",
+    "preferred": false,
+    "stock": 1078352,
+    "price_1": 0.0078,
+    "category": "Multilayer Ceramic Capacitors MLCC - SMD/SMT",
+    "describe": "220nF 25V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10B224KA8NNNC_C21120.pdf"
+   },
+   "runner_up": [
+    "C64705",
+    "C344195",
+    "C107083"
+   ]
+  },
+  "kind=R|pkg=0603|tol=1%|value=4.7k": {
+   "spec": {
+    "kind": "R",
+    "value": "4.7k",
+    "pkg": "0603",
+    "tol": "1%"
+   },
+   "keyword": "4.7kΩ 0603",
+   "candidates": 87,
+   "choice": {
+    "lcsc": "C23162",
+    "mpn": "0603WAF4701T5E",
+    "brand": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0603",
+    "library": "basic",
+    "preferred": false,
+    "stock": 19107349,
+    "price_1": 0.0016,
+    "category": "Chip Resistor - Surface Mount",
+    "describe": "-55℃~+155℃ 100mW 4.7kΩ 75V Thick Film Resistor ±1% ±100ppm/℃ 0603 Chip Resistor - Surface Mount ROHS",
+    "datasheet": "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF4701T5E_C23162.pdf"
+   },
+   "runner_up": [
+    "C22369814",
+    "C99782",
+    "C2907034"
+   ]
+  }
+ },
+ "checked_utc": "2026-12-10T06:55:33+00:00",
+ "source": "https://jlcpcb.com/api/overseas-pcb-order/v1/shoppingCart/smtGood/selectSmtComponentList",
+ "min_stock": 500
+}

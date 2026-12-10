@@ -1,0 +1,30 @@
+rail,regulator,source,load,qty,current_typ_mA,current_max_mA,basis
+1V8_DDS,TPS7A2018 (300 mA),3V3_D,AD9954 single-tone (AVDD+DVDD),1,90,95,"AD9954 Rev C: 162 mW typ / 171 mW max at 1.8 V (400 MSPS; 250 MHz used, so lower)"
+1V8_DDS,,,AD9954 DAC output current via 49.9R to AVDD,1,10,10,"IOUT = 39.19/3.92k = 10 mA combined"
+1V8_ADC,TPS7A2018 (300 mA),3V3_D,ADC3662 AVDD 25 MSPS,1,34,42,"ADC366x SBAS991B 6.x: IAVDD ext. reference"
+1V8_ADC,,,ADC3662 IOVDD (via ferrite) 1-wire SLVDS with decimation,1,31,45,"IIOVDD 1-wire 31 typ / 45 max (decimation rows 30-40 mA); internal reference adds some mA (ASSUMED within max)"
+3V3_A,LP5907-3.3 (250 mA),5V_SYS,THS4541 Vs+ (4.8 V total),2,10.1,11.5,"THS4541: Iq 10.1 mA at 5 V; max ASSUMED +15 %"
+3V3_A,,,ADS131M02 AVDD high-resolution,1,1.8,2.15,ADS131M02 power-supply table
+3V3_A,,,DAC80501M VDD,1,1,1.5,"DAC80501 IDD ~1 mA (Figure 7-27); max ASSUMED"
+N1V5_A,TPS72301 (200 mA),N4V_A,THS4541 Vs- return,2,10.1,11.5,same as Vs+
+3V3_CLK,LP5907-3.3 (250 mA),5V_SYS,LMK1C1104 core + 4 outputs at 25 MHz,1,10,20,"ASSUMED from IDD vs frequency (datasheet gives 100 MHz/5 pF case)"
+3V3_CLK,,,LMK1C1104 output loads (180+220R and 330+100R dividers),2,4,4.5,"3.3 V / 400-430R at 50 % duty"
+3V3_CLK,,,DS90LV011A (+3.5 mA LVDS loop),1,8.5,11.5,"DS90LV011A IDD 5 typ / 8 max (no load) + 3.5 mA output"
+3V3_CLK,,,74LVC1G74 /2,1,0.5,1,ASSUMED (CMOS dynamic at 25 MHz)
+P4V_A,LM27762 OUT+ (250 mA),5V_SYS,OPA810 input buffers (+load ~2.5 mA avg),2,6.2,7.1,"OPA810 Iq 3.7 typ / 4.6 max + load"
+P4V_A,,,OPA695 DDS diff amp + output buffer,2,14,16,"OPA695 supply current 14 mA (datasheet front page); max ASSUMED"
+P4V_A,,,OPA695 output load (1 V peak into 49.9R + 50R),1,6.4,10,"half-wave average of 10 mA peak; max = peak"
+P4V_A,,,OPA192 LF stage,1,1,1.2,OPA192 Iq per amplifier
+N4V_A,LM27762 OUT- (250 mA),5V_SYS (charge pump),same amplifiers as P4V_A,1,47.8,57.4,sum of P4V_A rows
+N4V_A,,,TPS72301 input (THS4541 negative supply),1,20.2,23,from N1V5_A
+5V_SYS,TPS62933F (3 A),VIN_12,"relay coils HFD4/5-SR: MUTE + up to 5 more",6,28,28,"ASSUMED 140 mW per 5 V coil; typical state 3 coils on (84 mA), max 6 (168 mA). Verify with the HFD4 datasheet"
+5V_SYS,,,LDO/charge-pump inputs (3V3_A + 3V3_CLK + LM27762 P/N + Iq),1,166,206,sum of the rows above
+3V3_D,TPS62933F (3 A),VIN_12,RP2350A at 150 MHz (VREG_VIN + IOVDD),1,30,60,"RP2350 Table 1693: ~15 mA typical apps; doubled for PIO+DMA+both cores (ASSUMED)"
+3V3_D,,,W25Q32 flash,1,5,15,ASSUMED (read current)
+3V3_D,,,DS90LV048A,1,9,15,DS90LV048A ICC no load
+3V3_D,,,"TCA9535, TPL7407L logic, AXC4T774, TMP102, TLV803, 74LVC1G08, LED",1,5,8,ASSUMED (small logic)
+3V3_D,,,ADS131M02 DVDD + AD9954 DVDD_I/O,1,3,6,ASSUMED
+3V3_D,,,1V8_DDS + 1V8_ADC LDO inputs,1,165,192,sum of 1V8 rows (LDO input = output current)
+VIN_12,DC jack 12 V,external adapter,"TPS62933F 5V_SYS (P = 5 V x (84+166) mA / 0.85)",1,122,183,"5V_SYS typ 250 mA (3 relays), max 374 mA (6 relays); efficiency 85 % ASSUMED"
+VIN_12,,,"TPS62933F 3V3_D (P = 3.3 V x 217 mA / 0.85)",1,70,96,"3V3_D typ 217 mA, max 296 mA; efficiency 85 % ASSUMED"
+VIN_12,,,TOTAL from 12 V,1,192,279,"about 2.3 W typ / 3.35 W max; adapter >= 12 V 0.5 A recommended (margin x1.7)"

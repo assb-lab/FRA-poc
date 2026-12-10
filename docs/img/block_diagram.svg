@@ -1,0 +1,227 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 790" width="1500" height="790" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, Yu Gothic, Meiryo, sans-serif">
+<rect width="1500" height="790" fill="#fff"/>
+<text x="20" y="34" font-size="20" font-weight="700" fill="#222" text-anchor="start">FRA-10M rev0.1 ブロック図</text>
+<text x="20" y="58" font-size="12" font-weight="400" fill="#555" text-anchor="start">PC から USB で周波数・振幅を指示 → 励振信号を EXC OUT から出力 → 外部装置の E MON / I MON を 2ch 同時に測定し、複素比（インピーダンス）を求める</text>
+<rect x="315" y="80" width="1175" height="195" rx="0" fill="#eef7ec" stroke="#a9d3a0" stroke-width="1.2"/>
+<text x="325" y="98" font-size="12.5" font-weight="700" fill="#2e7d32" text-anchor="start">励振（出力）</text>
+<rect x="315" y="285" width="685" height="115" rx="0" fill="#fdf3e3" stroke="#e8c58c" stroke-width="1.2"/>
+<text x="990" y="303" font-size="12.5" font-weight="700" fill="#c77700" text-anchor="end">クロック（全体が 25 MHz 水晶 1 個に同期）</text>
+<rect x="315" y="410" width="1175" height="270" rx="0" fill="#eaf1fb" stroke="#9fb9df" stroke-width="1.2"/>
+<text x="325" y="428" font-size="12.5" font-weight="700" fill="#2a5db0" text-anchor="start">測定（入力）: E と I は同じ回路を 2 系統</text>
+<rect x="20" y="695" width="1470" height="85" rx="0" fill="#fbecee" stroke="#e3a5ae" stroke-width="1.2"/>
+<text x="30" y="713" font-size="12.5" font-weight="700" fill="#c0392b" text-anchor="start">電源</text>
+<polyline points="120,160 150,160" fill="none" stroke="#2a5db0" stroke-width="1.6"/>
+<polygon points="150,160 141.0,164.5 141.0,155.5" fill="#2a5db0"/>
+<rect x="122.5" y="141.5" width="24.9" height="14.5" fill="#fff"/>
+<text x="135" y="152" font-size="10.5" font-weight="400" fill="#444" text-anchor="middle">USB</text>
+<polyline points="120,250 150,250" fill="none" stroke="#2a5db0" stroke-width="1.6"/>
+<polygon points="150,250 141.0,254.5 141.0,245.5" fill="#2a5db0"/>
+<polyline points="120,330 150,330" fill="none" stroke="#2a5db0" stroke-width="1.6"/>
+<polyline points="290,140 330,140" fill="none" stroke="#2a5db0" stroke-width="1.6"/>
+<polygon points="330,140 321.0,144.5 321.0,135.5" fill="#2a5db0"/>
+<rect x="297.6" y="121.5" width="24.9" height="14.5" fill="#fff"/>
+<text x="310" y="132" font-size="10.5" font-weight="400" fill="#2a5db0" text-anchor="middle">SPI</text>
+<polyline points="490,140 530,140" fill="none" stroke="#2e7d32" stroke-width="1.6"/>
+<polygon points="530,140 521.0,144.5 521.0,135.5" fill="#2e7d32"/>
+<polyline points="670,140 710,140" fill="none" stroke="#2e7d32" stroke-width="1.6"/>
+<polygon points="710,140 701.0,144.5 701.0,135.5" fill="#2e7d32"/>
+<polyline points="850,140 890,140" fill="none" stroke="#2e7d32" stroke-width="1.6"/>
+<polygon points="890,140 881.0,144.5 881.0,135.5" fill="#2e7d32"/>
+<rect x="860.7" y="121.5" width="18.6" height="14.5" fill="#eef7ec"/>
+<text x="870" y="132" font-size="10.5" font-weight="400" fill="#2e7d32" text-anchor="middle">HF</text>
+<polyline points="1000,160 1040,160" fill="none" stroke="#2e7d32" stroke-width="1.6"/>
+<polygon points="1040,160 1031.0,164.5 1031.0,155.5" fill="#2e7d32"/>
+<polyline points="1160,160 1200,160" fill="none" stroke="#2e7d32" stroke-width="1.6"/>
+<polygon points="1200,160 1191.0,164.5 1191.0,155.5" fill="#2e7d32"/>
+<polyline points="1320,160 1360,160" fill="none" stroke="#2e7d32" stroke-width="1.6"/>
+<polygon points="1360,160 1351.0,164.5 1351.0,155.5" fill="#2e7d32"/>
+<polyline points="290,230 530,230" fill="none" stroke="#2a5db0" stroke-width="1.6"/>
+<polygon points="530,230 521.0,234.5 521.0,225.5" fill="#2a5db0"/>
+<rect x="407.6" y="211.5" width="24.9" height="14.5" fill="#eef7ec"/>
+<text x="420" y="222" font-size="10.5" font-weight="400" fill="#2a5db0" text-anchor="middle">SPI</text>
+<polyline points="670,230 710,230" fill="none" stroke="#2e7d32" stroke-width="1.6"/>
+<polygon points="710,230 701.0,234.5 701.0,225.5" fill="#2e7d32"/>
+<polyline points="850,230 890,230" fill="none" stroke="#2e7d32" stroke-width="1.6"/>
+<polygon points="890,230 881.0,234.5 881.0,225.5" fill="#2e7d32"/>
+<rect x="860.7" y="211.5" width="18.6" height="14.5" fill="#eef7ec"/>
+<text x="870" y="222" font-size="10.5" font-weight="400" fill="#2e7d32" text-anchor="middle">LF</text>
+<polyline points="470,345 520,345" fill="none" stroke="#c77700" stroke-width="1.6"/>
+<polygon points="520,345 511.0,349.5 511.0,340.5" fill="#c77700"/>
+<polyline points="520,320 505,320 505,185 410,185 410,170" fill="none" stroke="#c77700" stroke-width="1.6"/>
+<polygon points="410,170 414.5,179.0 405.5,179.0" fill="#c77700"/>
+<rect x="433.1" y="169.5" width="43.8" height="14.5" fill="#eef7ec"/>
+<text x="455" y="180" font-size="10.5" font-weight="400" fill="#c77700" text-anchor="middle">REFCLK</text>
+<polyline points="540,370 540,390 290,390" fill="none" stroke="#c77700" stroke-width="1.6"/>
+<polygon points="290,390 299.0,385.5 299.0,394.5" fill="#c77700"/>
+<rect x="385.5" y="373.5" width="69.0" height="14.5" fill="#fdf3e3"/>
+<text x="420" y="384" font-size="10.5" font-weight="400" fill="#c77700" text-anchor="middle">XIN 25 MHz</text>
+<polyline points="620,370 620,450" fill="none" stroke="#c77700" stroke-width="1.6"/>
+<polygon points="620,450 615.5,441.0 624.5,441.0" fill="#c77700"/>
+<rect x="607.5" y="401.5" width="24.9" height="14.5" fill="#eaf1fb"/>
+<text x="620" y="412" font-size="10.5" font-weight="400" fill="#c77700" text-anchor="middle">CLK</text>
+<polyline points="680,345 730,345" fill="none" stroke="#c77700" stroke-width="1.6"/>
+<polygon points="730,345 721.0,349.5 721.0,340.5" fill="#c77700"/>
+<polyline points="810,370 810,395 670,395 670,450" fill="none" stroke="#c77700" stroke-width="1.6"/>
+<polygon points="670,450 665.5,441.0 674.5,441.0" fill="#c77700"/>
+<rect x="723.1" y="378.5" width="43.8" height="14.5" fill="#fdf3e3"/>
+<text x="745" y="389" font-size="10.5" font-weight="400" fill="#c77700" text-anchor="middle">DCLKIN</text>
+<polyline points="1360,480 1300,480" fill="none" stroke="#2e7d32" stroke-width="1.6"/>
+<polygon points="1300,480 1309.0,475.5 1309.0,484.5" fill="#2e7d32"/>
+<polyline points="1360,610 1330,610 1330,500 1300,500" fill="none" stroke="#2e7d32" stroke-width="1.6"/>
+<polygon points="1300,500 1309.0,495.5 1309.0,504.5" fill="#2e7d32"/>
+<polyline points="1150,490 1110,490" fill="none" stroke="#2e7d32" stroke-width="1.6"/>
+<polygon points="1110,490 1119.0,485.5 1119.0,494.5" fill="#2e7d32"/>
+<polyline points="960,490 920,490" fill="none" stroke="#2e7d32" stroke-width="1.6"/>
+<polygon points="920,490 929.0,485.5 929.0,494.5" fill="#2e7d32"/>
+<polyline points="750,490 700,490" fill="none" stroke="#2e7d32" stroke-width="1.6"/>
+<polygon points="700,490 709.0,485.5 709.0,494.5" fill="#2e7d32"/>
+<rect x="711.5" y="471.5" width="27.0" height="14.5" fill="#eaf1fb"/>
+<text x="725" y="482" font-size="10.5" font-weight="400" fill="#2e7d32" text-anchor="middle">差動</text>
+<polyline points="530,490 480,490" fill="none" stroke="#2a5db0" stroke-width="1.6"/>
+<polygon points="480,490 489.0,485.5 489.0,494.5" fill="#2a5db0"/>
+<rect x="486.2" y="471.5" width="37.5" height="14.5" fill="#eaf1fb"/>
+<text x="505" y="482" font-size="10.5" font-weight="400" fill="#2a5db0" text-anchor="middle">SLVDS</text>
+<polyline points="330,490 290,490" fill="none" stroke="#2a5db0" stroke-width="1.6"/>
+<polygon points="290,490 299.0,485.5 299.0,494.5" fill="#2a5db0"/>
+<rect x="297.6" y="471.5" width="24.9" height="14.5" fill="#fff"/>
+<text x="310" y="482" font-size="10.5" font-weight="400" fill="#2a5db0" text-anchor="middle">PIO</text>
+<polyline points="1030,530 1030,600 700,600" fill="none" stroke="#2e7d32" stroke-width="1.6"/>
+<polygon points="700,600 709.0,595.5 709.0,604.5" fill="#2e7d32"/>
+<rect x="826.0" y="581.5" width="87.9" height="14.5" fill="#eaf1fb"/>
+<text x="870" y="592" font-size="10.5" font-weight="400" fill="#2e7d32" text-anchor="middle">E_BUF / I_BUF</text>
+<polyline points="530,600 290,600" fill="none" stroke="#2a5db0" stroke-width="1.6"/>
+<polygon points="290,600 299.0,595.5 299.0,604.5" fill="#2a5db0"/>
+<rect x="397.6" y="581.5" width="24.9" height="14.5" fill="#eaf1fb"/>
+<text x="410" y="592" font-size="10.5" font-weight="400" fill="#2a5db0" text-anchor="middle">SPI</text>
+<polyline points="290,650 1150,650" fill="none" stroke="#2a5db0" stroke-width="1.6"/>
+<polygon points="1150,650 1141.0,654.5 1141.0,645.5" fill="#2a5db0"/>
+<rect x="707.5" y="633.5" width="24.9" height="14.5" fill="#eaf1fb"/>
+<text x="720" y="644" font-size="10.5" font-weight="400" fill="#2a5db0" text-anchor="middle">I2C</text>
+<polyline points="1225,620 1225,530" fill="none" stroke="#777" stroke-width="1.4" stroke-dasharray="5 4"/>
+<polygon points="1225,530 1229.5,539.0 1220.5,539.0" fill="#777"/>
+<rect x="1206.2" y="569.5" width="37.5" height="14.5" fill="#eaf1fb"/>
+<text x="1225" y="580" font-size="10.5" font-weight="400" fill="#777" text-anchor="middle">K5/K6</text>
+<polyline points="1340,670 1494,670 1494,266 945,266" fill="none" stroke="#777" stroke-width="1.4" stroke-dasharray="5 4"/>
+<polyline points="945,266 945,260" fill="none" stroke="#777" stroke-width="1.4" stroke-dasharray="5 4"/>
+<polygon points="945,260 949.5,269.0 940.5,269.0" fill="#777"/>
+<polyline points="1100,266 1100,200" fill="none" stroke="#777" stroke-width="1.4" stroke-dasharray="5 4"/>
+<polygon points="1100,200 1104.5,209.0 1095.5,209.0" fill="#777"/>
+<polyline points="1420,266 1420,200" fill="none" stroke="#777" stroke-width="1.4" stroke-dasharray="5 4"/>
+<polygon points="1420,200 1424.5,209.0 1415.5,209.0" fill="#777"/>
+<rect x="1240.0" y="260.0" width="40.0" height="14.0" fill="#eef7ec"/>
+<text x="1260" y="270" font-size="10" font-weight="400" fill="#777" text-anchor="middle">K1〜K4</text>
+<polyline points="130,740 170,740" fill="none" stroke="#c0392b" stroke-width="2.2"/>
+<polygon points="170,740 161.0,744.5 161.0,735.5" fill="#c0392b"/>
+<polyline points="400,740 440,740" fill="none" stroke="#c0392b" stroke-width="2.2"/>
+<polygon points="440,740 431.0,744.5 431.0,735.5" fill="#c0392b"/>
+<polyline points="1020,740 1060,740" fill="none" stroke="#c0392b" stroke-width="2.2"/>
+<polygon points="1060,740 1051.0,744.5 1051.0,735.5" fill="#c0392b"/>
+<rect x="20" y="120" width="100" height="80" rx="6" fill="#f4f4f4" stroke="#555" stroke-width="1.2"/>
+<text x="29" y="142" font-size="13.5" font-weight="700" fill="#222" text-anchor="start">PC</text>
+<text x="29" y="161" font-size="11" font-weight="400" fill="#333" text-anchor="start">USB-C</text>
+<text x="29" y="178" font-size="11" font-weight="400" fill="#333" text-anchor="start">（データのみ）</text>
+<rect x="20" y="225" width="100" height="55" rx="6" fill="#f4f4f4" stroke="#555" stroke-width="1.2"/>
+<text x="29" y="247" font-size="13.5" font-weight="700" fill="#222" text-anchor="start">SWD J3</text>
+<text x="29" y="266" font-size="11" font-weight="400" fill="#333" text-anchor="start">書込み</text>
+<rect x="20" y="305" width="100" height="55" rx="6" fill="#f4f4f4" stroke="#555" stroke-width="1.2"/>
+<text x="29" y="327" font-size="13.5" font-weight="700" fill="#222" text-anchor="start">TRIG J7</text>
+<text x="29" y="346" font-size="11" font-weight="400" fill="#333" text-anchor="start">同期 3.3 V</text>
+<rect x="150" y="110" width="140" height="570" rx="6" fill="#f1f1f6" stroke="#555" stroke-width="1.2"/>
+<text x="159" y="132" font-size="13.5" font-weight="700" fill="#222" text-anchor="start">マイコン</text>
+<text x="159" y="151" font-size="11" font-weight="400" fill="#333" text-anchor="start">RP2350A (U10)</text>
+<text x="159" y="168" font-size="11" font-weight="400" fill="#333" text-anchor="start"></text>
+<text x="159" y="185" font-size="11" font-weight="400" fill="#333" text-anchor="start">・USB で PC と通信</text>
+<text x="159" y="202" font-size="11" font-weight="400" fill="#333" text-anchor="start">・DDS / DAC の設定</text>
+<text x="159" y="219" font-size="11" font-weight="400" fill="#333" text-anchor="start">・PIO + DMA で</text>
+<text x="159" y="236" font-size="11" font-weight="400" fill="#333" text-anchor="start">  ADC データを受信</text>
+<text x="159" y="253" font-size="11" font-weight="400" fill="#333" text-anchor="start">・単一周波数 DFT</text>
+<text x="159" y="270" font-size="11" font-weight="400" fill="#333" text-anchor="start">・リレー切替</text>
+<text x="159" y="287" font-size="11" font-weight="400" fill="#333" text-anchor="start"></text>
+<text x="159" y="304" font-size="11" font-weight="400" fill="#333" text-anchor="start">Flash W25Q32</text>
+<text x="159" y="321" font-size="11" font-weight="400" fill="#333" text-anchor="start">USB 保護 USBLC6</text>
+<rect x="330" y="110" width="160" height="60" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="339" y="132" font-size="13.5" font-weight="700" fill="#222" text-anchor="start">DDS U16</text>
+<text x="339" y="151" font-size="11" font-weight="400" fill="#333" text-anchor="start">AD9954（250 MHz）</text>
+<rect x="530" y="110" width="140" height="60" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="539" y="132" font-size="13.5" font-weight="700" fill="#222" text-anchor="start">LC 5次 LPF</text>
+<text x="539" y="151" font-size="11" font-weight="400" fill="#333" text-anchor="start">fc 約 45 MHz</text>
+<rect x="710" y="110" width="140" height="60" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="719" y="132" font-size="13.5" font-weight="700" fill="#222" text-anchor="start">差動→単端 U17</text>
+<text x="719" y="151" font-size="11" font-weight="400" fill="#333" text-anchor="start">OPA695（G = 2）</text>
+<rect x="530" y="200" width="140" height="60" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="539" y="222" font-size="13.5" font-weight="700" fill="#222" text-anchor="start">低周波 DAC U18</text>
+<text x="539" y="241" font-size="11" font-weight="400" fill="#333" text-anchor="start">DAC80501 16 bit</text>
+<rect x="710" y="200" width="140" height="60" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="719" y="222" font-size="13.5" font-weight="700" fill="#222" text-anchor="start">LF アンプ U19</text>
+<text x="719" y="241" font-size="11" font-weight="400" fill="#333" text-anchor="start">OPA192, 18 kHz</text>
+<rect x="890" y="110" width="110" height="150" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="899" y="132" font-size="13.5" font-weight="700" fill="#222" text-anchor="start">HF/LF</text>
+<text x="899" y="151" font-size="11" font-weight="400" fill="#333" text-anchor="start">切替 K1</text>
+<text x="899" y="168" font-size="11" font-weight="400" fill="#333" text-anchor="start"></text>
+<text x="899" y="185" font-size="11" font-weight="400" fill="#333" text-anchor="start">10 MHz 以下</text>
+<text x="899" y="202" font-size="11" font-weight="400" fill="#333" text-anchor="start">は HF、</text>
+<text x="899" y="219" font-size="11" font-weight="400" fill="#333" text-anchor="start">低周波は LF</text>
+<rect x="1040" y="120" width="120" height="80" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="1049" y="142" font-size="13.5" font-weight="700" fill="#222" text-anchor="start">減衰 K2/K3</text>
+<text x="1049" y="161" font-size="11" font-weight="400" fill="#333" text-anchor="start">/10 × 2 段</text>
+<text x="1049" y="178" font-size="11" font-weight="400" fill="#333" text-anchor="start">0/−20/−40 dB</text>
+<rect x="1200" y="120" width="120" height="80" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="1209" y="142" font-size="13.5" font-weight="700" fill="#222" text-anchor="start">出力 U20</text>
+<text x="1209" y="161" font-size="11" font-weight="400" fill="#333" text-anchor="start">OPA695 G = +2</text>
+<text x="1209" y="178" font-size="11" font-weight="400" fill="#333" text-anchor="start">出力抵抗 49.9 Ω</text>
+<rect x="1360" y="120" width="120" height="80" rx="6" fill="#f4f4f4" stroke="#555" stroke-width="1.2"/>
+<text x="1369" y="142" font-size="13.5" font-weight="700" fill="#222" text-anchor="start">EXC OUT</text>
+<text x="1369" y="161" font-size="11" font-weight="400" fill="#333" text-anchor="start">ミュート K4</text>
+<text x="1369" y="178" font-size="11" font-weight="400" fill="#333" text-anchor="start">BNC J4</text>
+<rect x="330" y="315" width="140" height="60" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="339" y="337" font-size="13.5" font-weight="700" fill="#222" text-anchor="start">水晶 Y1</text>
+<text x="339" y="356" font-size="11" font-weight="400" fill="#333" text-anchor="start">25 MHz</text>
+<rect x="520" y="315" width="160" height="55" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="529" y="337" font-size="13.5" font-weight="700" fill="#222" text-anchor="start">分配 U13</text>
+<text x="529" y="356" font-size="11" font-weight="400" fill="#333" text-anchor="start">LMK1C1104 ×4</text>
+<rect x="730" y="315" width="160" height="55" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="739" y="337" font-size="13.5" font-weight="700" fill="#222" text-anchor="start">1/2 + LVDS</text>
+<text x="739" y="356" font-size="11" font-weight="400" fill="#333" text-anchor="start">U14 + U15</text>
+<rect x="330" y="450" width="150" height="80" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="339" y="472" font-size="13.5" font-weight="700" fill="#222" text-anchor="start">LVDS 受信 U26</text>
+<text x="339" y="491" font-size="11" font-weight="400" fill="#333" text-anchor="start">DS90LV048A</text>
+<text x="339" y="508" font-size="11" font-weight="400" fill="#333" text-anchor="start">→ 3.3 V</text>
+<rect x="530" y="450" width="170" height="80" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="539" y="472" font-size="13.5" font-weight="700" fill="#222" text-anchor="start">高速 ADC U25</text>
+<text x="539" y="491" font-size="11" font-weight="400" fill="#333" text-anchor="start">ADC3662 16 bit</text>
+<text x="539" y="508" font-size="11" font-weight="400" fill="#333" text-anchor="start">25 MSPS, DDC 内蔵</text>
+<rect x="750" y="450" width="170" height="80" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="759" y="472" font-size="13.5" font-weight="700" fill="#222" text-anchor="start">差動アンプ+AAF</text>
+<text x="759" y="491" font-size="11" font-weight="400" fill="#333" text-anchor="start">THS4541 × 2</text>
+<text x="759" y="508" font-size="11" font-weight="400" fill="#333" text-anchor="start">−3 dB 17 MHz</text>
+<rect x="960" y="450" width="150" height="80" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="969" y="472" font-size="13.5" font-weight="700" fill="#222" text-anchor="start">バッファ</text>
+<text x="969" y="491" font-size="11" font-weight="400" fill="#333" text-anchor="start">OPA810 × 2</text>
+<text x="969" y="508" font-size="11" font-weight="400" fill="#333" text-anchor="start">入力 1 MΩ</text>
+<rect x="1150" y="450" width="150" height="80" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="1159" y="472" font-size="13.5" font-weight="700" fill="#222" text-anchor="start">レンジ K5/K6</text>
+<text x="1159" y="491" font-size="11" font-weight="400" fill="#333" text-anchor="start">±2.5 V / ±5 V</text>
+<text x="1159" y="508" font-size="11" font-weight="400" fill="#333" text-anchor="start">（1/2 分圧）</text>
+<rect x="1360" y="445" width="120" height="75" rx="6" fill="#f4f4f4" stroke="#555" stroke-width="1.2"/>
+<text x="1369" y="467" font-size="13.5" font-weight="700" fill="#222" text-anchor="start">E MON IN</text>
+<text x="1369" y="486" font-size="11" font-weight="400" fill="#333" text-anchor="start">BNC J5</text>
+<rect x="1360" y="575" width="120" height="75" rx="6" fill="#f4f4f4" stroke="#555" stroke-width="1.2"/>
+<text x="1369" y="597" font-size="13.5" font-weight="700" fill="#222" text-anchor="start">I MON IN</text>
+<text x="1369" y="616" font-size="11" font-weight="400" fill="#333" text-anchor="start">BNC J6</text>
+<rect x="530" y="570" width="170" height="60" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="539" y="592" font-size="13.5" font-weight="700" fill="#222" text-anchor="start">低速 ADC U28</text>
+<text x="539" y="611" font-size="11" font-weight="400" fill="#333" text-anchor="start">ADS131M02 24 bit</text>
+<rect x="1150" y="620" width="190" height="60" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="1159" y="642" font-size="13.5" font-weight="700" fill="#222" text-anchor="start">リレー駆動</text>
+<text x="1159" y="661" font-size="11" font-weight="400" fill="#333" text-anchor="start">TCA9535 + TPL7407L</text>
+<rect x="20" y="720" width="110" height="55" rx="6" fill="#f4f4f4" stroke="#555" stroke-width="1.2"/>
+<text x="29" y="742" font-size="13.5" font-weight="700" fill="#222" text-anchor="start">DC IN J1</text>
+<text x="29" y="761" font-size="11" font-weight="400" fill="#333" text-anchor="start">12 V</text>
+<rect x="170" y="720" width="230" height="55" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="179" y="742" font-size="13.5" font-weight="700" fill="#222" text-anchor="start">DC/DC U1/U2</text>
+<text x="179" y="761" font-size="11" font-weight="400" fill="#333" text-anchor="start">TPS62933F → 5 V, 3.3 V</text>
+<rect x="440" y="720" width="580" height="55" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<text x="449" y="742" font-size="13.5" font-weight="700" fill="#222" text-anchor="start">アナログ電源（LDO・チャージポンプ）</text>
+<text x="449" y="761" font-size="11" font-weight="400" fill="#333" text-anchor="start">±4 V LM27762、−1.5 V TPS72301、3.3 V LP5907 ×2、1.8 V TPS7A2018 ×2</text>
+<text x="1070" y="745" font-size="11.5" font-weight="700" fill="#c0392b" text-anchor="start">→ 全回路へ。電源異常（PWR_OK）で出力を自動ミュート</text>
+</svg>
