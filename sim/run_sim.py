@@ -27,7 +27,7 @@ HERE = Path(__file__).resolve().parent
 OUT = HERE / "out"
 MODELS = HERE / "models.lib"
 NGSPICE = "ngspice"
-PARAMS = ".param P2_810=200e6 GBW_SCALE_4541=1\n"
+PARAMS = ".param P2_810=200e6 GBW_SCALE_4541=1 GBW_SCALE_810=1\n"
 
 
 def run(name: str, body: str, expr: str, start=10.0, stop=2e9, pts=100, params: str = PARAMS) -> list[tuple]:
@@ -110,11 +110,11 @@ def afe_body(direct=True, tol=None, gbw4541=1.0) -> str:
            f"Rs src in 50\nRdt in divm {g('rdt', 499e3)}\nCdt in divm {g('cdt', 12e-12)}\n"
            f"Rdb divm 0 {g('rdb', 499e3)}\nCdb divm 0 {g('cdb', 6.8e-12)}\nRprot divm bin 1e-3\n")
     return f"""Vsrc src 0 ac 1
-{inp}Crel bin 0 1p
+{inp}Crel bin 0 {g('crel', 1e-12)}
 Rbin bin bufin 220
-Cd bufin 0 3p
+Cd bufin 0 {g('cd', 3e-12)}
 XU1 bufin buf buf OPA810M
-Ctr buf 0 5p
+Ctr buf 0 {g('ctr', 5e-12)}
 Rg1 buf inm {g('rg1', 634)}
 Rg2 inp 0 {g('rg2', 634)}
 Rf1 inm op {g('rf1', 402)}
@@ -288,11 +288,11 @@ def main() -> int:
     loops = [
         ("OPA810 input buffer (unity)", "634R to FDA + 10k LF divider + 7 pF", loop_opa810(), "-v(o)/v(fb)", PARAMS),
         ("OPA810 input buffer, 2nd pole 100 MHz", "sensitivity: P2 halved", loop_opa810(), "-v(o)/v(fb)",
-         ".param P2_810=100e6 GBW_SCALE_4541=1\n"),
+         ".param P2_810=100e6 GBW_SCALE_4541=1 GBW_SCALE_810=1\n"),
         ("THS4541 FDA (G 0.634, NG 3.0)", "49.9R/68pF/24.9R/15pF AAF + ADC 8k||7pF", loop_ths4541(),
          "-(v(op)-v(om))/(v(fbp)-v(fbm))", PARAMS),
         ("THS4541 FDA, GBW +30 %", "sensitivity", loop_ths4541(), "-(v(op)-v(om))/(v(fbp)-v(fbm))",
-         ".param P2_810=200e6 GBW_SCALE_4541=1.3\n"),
+         ".param P2_810=200e6 GBW_SCALE_4541=1.3 GBW_SCALE_810=1\n"),
         ("OPA695 DDS diff amp (G 2)", "relay + 500R attenuator + 20 pF", loop_diffamp(), "-v(o)/v(fb)", PARAMS),
         ("OPA695 output buffer (G +2)", "49.9R + 1 m coax 100 pF + 50R", loop_outbuf("50R"), "-v(o)/v(fbn)", PARAMS),
         ("OPA695 output buffer (G +2)", "49.9R + 1 m coax 100 pF + 1 MOhm", loop_outbuf("1M"), "-v(o)/v(fbn)", PARAMS),

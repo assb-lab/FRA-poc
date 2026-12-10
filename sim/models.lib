@@ -8,14 +8,14 @@
 * ---------------------------------------------------------------- OPA810 (VFA)
 * Aol 120 dB, GBWP 70 MHz (SBOS799 Table 6.5), Ccm 2 pF, Cdiff 0.5 pF,
 * open-loop output impedance ~25 ohm at HF (Fig 6-49, read approx),
-* second pole 200 MHz ASSUMED.
+* second pole 200 MHz ASSUMED.  GBW_SCALE_810 (default 1) scales the GBW for Monte Carlo.
 .subckt OPA810M inp inn vo
 Ccmp inp 0 2p
 Ccmn inn 0 2p
 Cdif inp inn 0.5p
 G1 0 n1 inp inn 1
 R1 n1 0 1e6
-C1 n1 0 {1/(6.2832*1e6*70)}
+C1 n1 0 {1/(6.2832*1e6*70*GBW_SCALE_810)}
 E2 n2 0 n1 0 1
 R2 n2 n3 1
 C2 n3 0 {1/(6.2832*{P2_810})}

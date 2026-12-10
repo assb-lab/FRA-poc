@@ -1,0 +1,78 @@
+# FRA-10M 理論確度モデルの前提（指示書 §12）
+# generate_accuracy_map.py がこのファイルを読む。値を変えたら再生成すること。
+# basis: datasheet = メーカー公開値（typ）, design = scripts/design.py の定数,
+#        simulation = sim/mc_mismatch.py の ngspice 結果, derived = 上記からの計算,
+#        assumed = 根拠となる実測・規格値がない仮定（実機で置き換える）
+model_version: fra10m-accuracy-theory-0.1
+scope: >
+  FRA 単体の E/I 複素比 (H_E·E)/(H_I·I) の確度。外部装置（ポテンショスタット等）は仮定しない。
+  |Z| 軸への換算は外部装置の伝達関数・電流レンジが与えられた場合のみ行う（未実施）。
+
+grid:
+  f_min_hz: 0.01
+  f_max_hz: 10.0e+6
+  f_points_per_decade: 10
+  amp_min_v: 1.0e-5          # 可変チャネルの振幅（peak、FRA 入力端）
+  amp_max_v: 10.0
+  amp_points_per_decade: 10
+  fixed_channel_amp_v: 1.0   # もう一方のチャネル（peak）。E/I は対称なので E・I を入れ替えても同じ図
+  integration_s: [0.1, 1.0, 10.0]   # 実効積算時間（データ欠落区間を除いた取得時間）
+  min_cycles: 1              # 積算は整数周期。1/f より短い設定は 1 周期に延長
+  delta_t_c: 5.0             # 校正時と測定時の温度差
+
+ranges:                      # E/I MON 入力レンジ（K5/K6）
+  direct: {full_scale_v: 2.5, basis: design}
+  div2:   {full_scale_v: 5.0, basis: design}
+  headroom: 0.9              # FS の 90 % を超える振幅は「飽和」とする（DC オフセット 0 V 前提）
+  dc_offset_v: 0.0
+
+paths:
+  lf_hf_crossover_hz: 1000.0  # 指示書 §4.2 の重複帯域 0.5–2 kHz の中央。実装で決定（assumed）
+
+noise:                        # 片側スペクトル密度。FRA 入力端換算は generate 側で SPICE 伝達関数を使う
+  adc3662_snr_dbfs: {value: 81.9, basis: datasheet, note: "SBAS991B typ、25 MSPS、fIN 10 MHz、-1 dBFS（無信号 NSD -154 dBFS/Hz より保守的）"}
+  adc3662_fs_vpp_diff: {value: 3.2, basis: design}
+  adc3662_fs_hz: {value: 25.0e+6, basis: design}
+  ddc_output_bits: {value: 16, basis: assumed, note: "DDC 出力語長（hardware/timing_budget.md）。混合損失 6 dB は ADC 側の利得で補償と仮定"}
+  ddc_output_rate_hz: {value: 781250.0, basis: design, note: "25 MSPS / 32（複素）"}
+  ads131m02_dr_db: {value: 102.0, basis: datasheet, note: "TI ADS131M02 製品ページ typ。gain 1, 4 kSPS"}
+  ads131m02_fs_v: {value: 1.2, basis: datasheet}
+  ads131m02_noise_bw_hz: {value: 2000.0, basis: assumed, note: "DR 定義の帯域を ODR/2 と仮定"}
+  opa810_en_white_nv: {value: 6.3, basis: datasheet, note: "500 kHz typ"}
+  opa810_en_1khz_nv: {value: 9.5, basis: datasheet, note: "1 kHz typ。1 kHz 未満は 1/f 外挿（assumed）"}
+  ths4541_en_nv: {value: 2.2, basis: datasheet}
+  ths4541_noise_gain: {value: 2.97, basis: derived, note: "Rg 634 Ω || Rx/2 302 Ω, Rf 402 Ω"}
+  source_resistance_ohm: {value: 50.0, basis: assumed, note: "外部モニター出力の抵抗"}
+  series_resistance_ohm: {value: 220.0, basis: design}
+  divider_thevenin_ohm: {value: 249.5e+3, basis: design, note: "499 kΩ || 499 kΩ"}
+  divider_total_c_f: {value: 24.8e-12, basis: derived, note: "12 pF + 6.8 pF + 寄生 6 pF"}
+  temperature_k: 300.0
+  window_enbw_bins: {value: 1.0, basis: assumed, note: "整数周期の矩形窓"}
+
+systematic:
+  # 校正前 = 設計値（公称伝達関数）で補正し、個体校正なし。チャネル不整合は sim/out/mc の p95。
+  static_skew_ps: {value: 20.0, basis: assumed, note: "E/I 経路の配線長差と ADC チャネル間アパーチャ遅延差。自動配線のため未管理"}
+  # 校正後 = 同一信号を 2 入力に分配する複素校正（§12.3）を各レンジで実施した後の残差
+  cal_reference_skew_ps: {value: 5.0, basis: assumed, note: "分配 T・ケーブルの非対称。入替測定で平均化した後の残り"}
+  cal_reference_gain_pct: {value: 0.01, basis: assumed}
+  cal_integration_s: {value: 10.0, basis: assumed}
+  cal_amplitude_fraction_of_fs: {value: 0.5, basis: assumed}
+  resistor_tcr_ppm: {value: 25.0, basis: datasheet, note: "薄膜 ±25 ppm/°C（parts/passives.json）"}
+  gain_ratio_pairs_per_channel: {value: 2, basis: design, note: "Rf/Rg と LF/AAF 抵抗比"}
+  gbw_tc_pct_per_c: {value: 0.2, basis: assumed, note: "OPA810 / THS4541 の GBW 温度係数（データシートに数値なし）"}
+  gbw_untracked_fraction: {value: 0.3, basis: assumed, note: "2 チャネル間で追従しない割合"}
+  crosstalk_db_at_10mhz: {value: -80.0, basis: assumed, note: "E↔I（ADC + 基板）。20 dB/dec で低下、下限 crosstalk_floor_db。補正なし。§12.3 の片チャネル励起で実測し 2×2 補正すれば下げられる"}
+  crosstalk_floor_db: {value: -120.0, basis: datasheet, note: "ADS131M02 のチャネル間クロストーク typ -120 dB を HF 側にも適用（ADC3662 データシートにクロストーク規定なし）"}
+  excitation_leak_db_at_10mhz: {value: -100.0, basis: assumed, note: "EXC OUT 1 V peak から各入力への結合。20 dB/dec で低下、-140 dB 下限。補正なし"}
+  excitation_leak_floor_db: {value: -140.0, basis: assumed}
+  excitation_amp_v: {value: 1.0, basis: design}
+  harmonic_dbc: {value: -60.0, basis: assumed, note: "励振 + 被測定系の 2〜7 次高調波（各次）。HF 経路で測定周波数に折り返す成分のみ誤差"}
+  harmonic_orders: [2, 3, 4, 5, 6, 7]
+
+combine:
+  # 各項を 95 % 境界で表し、独立とみなして RSS（95 % 上側誤差境界の近似）。
+  # ランダム項は 1.96σ。最悪値の線形和も CSV に併記する。
+  random_k95: 1.96
+  contour_mag_pct: [0.1, 0.3, 1.0, 3.0, 10.0]
+  contour_phase_deg: [0.1, 0.3, 1.0, 3.0, 10.0]
+  invalid_above_mag_pct: 10.0
