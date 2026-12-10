@@ -194,6 +194,7 @@ PWR_OK、ADC_VCM。立上げ手順は [reports/bringup_and_test.md](reports/brin
 | PCB DRC | EasyEDA Pro | **0 件**（[reports/erc_drc_report.md](reports/erc_drc_report.md)） |
 | 製造データの導通 | Gerber から銅箔のつながりを組み直して設計と比較 | 1072 パッド / 214 ネット、**短絡 0・断線 0**（[reports/gerber_netlist_check.md](reports/gerber_netlist_check.md)） |
 | BOM / CPL | 設計・BOM・座標ファイルの突き合わせ | 309 部品（裏面 0、未実装 2）、**整合 OK** |
+| 確度マップ（理論） | 誤差モデル（データシート・SPICE・仮定値）、指示書 §12 | FRA 単体の E/I 比のみ。校正後・積算 1 s・他方 1 V で、1 kHz〜100 kHz は 106 µV 以上で 1 % / 1° 以内、10 MHz は 10.6 mV 以上。**未検証**（[accuracy/](accuracy/README.md)） |
 | G1（ADC 受信） | 机上のタイミング予算 | 取込み余裕 約 12 ns / 18 ns。**実機未確認のため未合格**（[reports/feasibility.md](reports/feasibility.md)） |
 
 まとめは [reports/design-verification.md](reports/design-verification.md)、シミュレーションの詳細は
@@ -207,6 +208,18 @@ PWR_OK、ADC_VCM。立上げ手順は [reports/bringup_and_test.md](reports/brin
 消えます。一方、40 MHz での減衰は約 9 dB しかなく、10 MHz の 4 次・6 次高調波の折り返しは励振の
 純度に頼っています（未解決事項 #5）。
 
+### 確度マップ（理論のみ）
+
+指示書 §12 の確度マップのうち、**FRA 単体**の理論マップを作りました（[accuracy/README.md](accuracy/README.md)）。
+縦軸は |Z| ではなく入力振幅です。|Z| に直すには接続するポテンショスタットのモニター伝達関数と
+電流レンジが必要で、まだ換算していません。実測による検証もしていません。
+
+![確度マップ（振幅誤差）](accuracy/theoretical_magnitude.png)
+
+- 10 MHz の E/I 位相差は校正前で 95 % 1.57°（アンプ GBW のばらつきを含むモンテカルロ）。0.1° を狙うには
+  個体校正が必須です。
+- 小振幅側の限界は、E↔I クロストークと励振の漏れ込みの**仮定値**でほぼ決まります。§12.3 の実測で置き換えます。
+
 ## 7. 未解決事項・注意点（必ず読んでください）
 
 すべての項目は [reports/open_issues.md](reports/open_issues.md) にあります。主なもの：
@@ -219,7 +232,8 @@ PWR_OK、ADC_VCM。立上げ手順は [reports/bringup_and_test.md](reports/brin
 - **回路**：AD9954 の DAC 出力電圧が許容範囲の上限ちょうど、250 MHz が AD9954 の VCO レンジの
   境界、25 MSPS での高調波の折り返し、DC/DC・LDO の安定性は未シミュレーション。
 - **露出パッド内のビア**：U10・U16・U25 の露出パッドにサーマルビア（各 9 個）があり、充填していない。
-- **未作成**：ファームウェア、PC ソフト、確度マップ（指示書 §12）、専用の組立図。
+- **確度マップ**：FRA 単体の理論のみ（[accuracy/](accuracy/README.md)）。小振幅側は仮定値で決まり、実測・|Z| への換算は未実施。
+- **未作成**：ファームウェア、PC ソフト、専用の組立図。
 
 ## 8. 製造（発注）について
 
@@ -250,7 +264,8 @@ PWR_OK、ADC_VCM。立上げ手順は [reports/bringup_and_test.md](reports/brin
 | `scripts/make_jlc_files.py` | `hardware/bom_master.csv`、JLC 形式 BOM / CPL と整合チェック |
 | `scripts/pin_report.py` | ピン対応表 `docs/pin_map.md` |
 | `scripts/doc_images.py` | この README の画像（`docs/img/`）と `hardware/block_diagram.svg` |
-| `sim/` | ngspice の検証（`run_sim.py`、`models.lib`、`results.md`、`out/`） |
+| `sim/` | ngspice の検証（`run_sim.py`、`models.lib`、`results.md`、`out/`）、確度マップ用のモンテカルロ（`mc_mismatch.py` → `out/mc/`） |
+| `accuracy/` | 確度マップ（理論）：前提 `model_assumptions.yaml`、生成 `generate_accuracy_map.py`、図・CSV |
 | `hardware/easyeda/` | EasyEDA Pro プロジェクト（編集可能な正本の複製） |
 | `hardware/exports/` | EasyEDA の出力（回路図 PDF/SVG、PCB PDF、Gerber、BOM/CPL xlsx、STEP、3D 画像、ネットリスト） |
 | `hardware/schematic.pdf`, `hardware/netlist.enet`, `hardware/block_diagram.svg` | 回路図（11 ページ）、EasyEDA ネットリスト、ブロック図 |
@@ -272,6 +287,8 @@ python3 scripts/resolve_passives.py       # 受動部品の LCSC 品番（キャ
 python3 scripts/design.py --bom build/bom.json
 python3 scripts/jlc_parts.py check build/bom.json build/stock_check.json   # 在庫確認（部品番号のみ送信）
 uv run --with matplotlib python sim/run_sim.py --plots                    # SPICE
+python3 sim/mc_mismatch.py                                                # 確度マップ用モンテカルロ（約 3 分）
+uv run --with numpy --with matplotlib --with pyyaml python3 accuracy/generate_accuracy_map.py   # 確度マップ
 ```
 
 ```bash

@@ -1,0 +1,409 @@
+freq_hz,amp_var_peak_v,amp_fixed_peak_v,adc_path,range_var,integration_set_s,cal_state,term,label_ja,kind,removed_by_calibration,basis,mag_pct_95,phase_deg_95
+0.01,1,1.0,lf,direct,1.0,before,random_noise,ランダム雑音,random,no,datasheet+design (1/f below 1 kHz assumed),6.31e-05,3.61e-05
+0.01,1,1.0,lf,direct,1.0,before,channel_mismatch,E/I チャネル不整合,systematic,yes,simulation (tolerances partly assumed),0.14,0
+0.01,1,1.0,lf,direct,1.0,before,static_skew,E/I 経路の時間差,systematic,yes,assumed,0,7.2e-11
+0.01,1,1.0,lf,direct,1.0,before,crosstalk,E↔I クロストーク,systematic,no,assumed,0.000141,8.1e-05
+0.01,1,1.0,lf,direct,1.0,before,excitation_leak,励振の漏れ込み,systematic,no,assumed,1.41e-05,8.1e-06
+0.01,1,1.0,lf,direct,1.0,before,harmonic_alias,高調波の折返し,systematic,no,assumed,0,0
+0.01,1,1.0,lf,direct,1.0,before,total_rss95,合計（RSS、95 %）,,,,0.14,8.91e-05
+0.01,1,1.0,lf,direct,1.0,before,total_linear,合計（線形和）,,,,0.14,0.000125
+0.01,0.01,1.0,lf,direct,1.0,before,random_noise,ランダム雑音,random,no,datasheet+design (1/f below 1 kHz assumed),0.00446,0.00255
+0.01,0.01,1.0,lf,direct,1.0,before,channel_mismatch,E/I チャネル不整合,systematic,yes,simulation (tolerances partly assumed),0.14,0
+0.01,0.01,1.0,lf,direct,1.0,before,static_skew,E/I 経路の時間差,systematic,yes,assumed,0,7.2e-11
+0.01,0.01,1.0,lf,direct,1.0,before,crosstalk,E↔I クロストーク,systematic,no,assumed,0.01,0.00573
+0.01,0.01,1.0,lf,direct,1.0,before,excitation_leak,励振の漏れ込み,systematic,no,assumed,0.001,0.000573
+0.01,0.01,1.0,lf,direct,1.0,before,harmonic_alias,高調波の折返し,systematic,no,assumed,0,0
+0.01,0.01,1.0,lf,direct,1.0,before,total_rss95,合計（RSS、95 %）,,,,0.14,0.0063
+0.01,0.01,1.0,lf,direct,1.0,before,total_linear,合計（線形和）,,,,0.155,0.00886
+0.01,0.001,1.0,lf,direct,1.0,before,random_noise,ランダム雑音,random,no,datasheet+design (1/f below 1 kHz assumed),0.0446,0.0255
+0.01,0.001,1.0,lf,direct,1.0,before,channel_mismatch,E/I チャネル不整合,systematic,yes,simulation (tolerances partly assumed),0.14,0
+0.01,0.001,1.0,lf,direct,1.0,before,static_skew,E/I 経路の時間差,systematic,yes,assumed,0,7.2e-11
+0.01,0.001,1.0,lf,direct,1.0,before,crosstalk,E↔I クロストーク,systematic,no,assumed,0.1,0.0573
+0.01,0.001,1.0,lf,direct,1.0,before,excitation_leak,励振の漏れ込み,systematic,no,assumed,0.01,0.00573
+0.01,0.001,1.0,lf,direct,1.0,before,harmonic_alias,高調波の折返し,systematic,no,assumed,0,0
+0.01,0.001,1.0,lf,direct,1.0,before,total_rss95,合計（RSS、95 %）,,,,0.178,0.063
+0.01,0.001,1.0,lf,direct,1.0,before,total_linear,合計（線形和）,,,,0.294,0.0886
+1,1,1.0,lf,direct,1.0,before,random_noise,ランダム雑音,random,no,datasheet+design (1/f below 1 kHz assumed),0.000114,6.55e-05
+1,1,1.0,lf,direct,1.0,before,channel_mismatch,E/I チャネル不整合,systematic,yes,simulation (tolerances partly assumed),0.14,4e-05
+1,1,1.0,lf,direct,1.0,before,static_skew,E/I 経路の時間差,systematic,yes,assumed,0,7.2e-09
+1,1,1.0,lf,direct,1.0,before,crosstalk,E↔I クロストーク,systematic,no,assumed,0.000141,8.1e-05
+1,1,1.0,lf,direct,1.0,before,excitation_leak,励振の漏れ込み,systematic,no,assumed,1.41e-05,8.1e-06
+1,1,1.0,lf,direct,1.0,before,harmonic_alias,高調波の折返し,systematic,no,assumed,0,0
+1,1,1.0,lf,direct,1.0,before,total_rss95,合計（RSS、95 %）,,,,0.14,0.000112
+1,1,1.0,lf,direct,1.0,before,total_linear,合計（線形和）,,,,0.14,0.000195
+1,0.01,1.0,lf,direct,1.0,before,random_noise,ランダム雑音,random,no,datasheet+design (1/f below 1 kHz assumed),0.00809,0.00463
+1,0.01,1.0,lf,direct,1.0,before,channel_mismatch,E/I チャネル不整合,systematic,yes,simulation (tolerances partly assumed),0.14,4e-05
+1,0.01,1.0,lf,direct,1.0,before,static_skew,E/I 経路の時間差,systematic,yes,assumed,0,7.2e-09
+1,0.01,1.0,lf,direct,1.0,before,crosstalk,E↔I クロストーク,systematic,no,assumed,0.01,0.00573
+1,0.01,1.0,lf,direct,1.0,before,excitation_leak,励振の漏れ込み,systematic,no,assumed,0.001,0.000573
+1,0.01,1.0,lf,direct,1.0,before,harmonic_alias,高調波の折返し,systematic,no,assumed,0,0
+1,0.01,1.0,lf,direct,1.0,before,total_rss95,合計（RSS、95 %）,,,,0.14,0.00739
+1,0.01,1.0,lf,direct,1.0,before,total_linear,合計（線形和）,,,,0.159,0.011
+1,0.001,1.0,lf,direct,1.0,before,random_noise,ランダム雑音,random,no,datasheet+design (1/f below 1 kHz assumed),0.0809,0.0463
+1,0.001,1.0,lf,direct,1.0,before,channel_mismatch,E/I チャネル不整合,systematic,yes,simulation (tolerances partly assumed),0.14,4e-05
+1,0.001,1.0,lf,direct,1.0,before,static_skew,E/I 経路の時間差,systematic,yes,assumed,0,7.2e-09
+1,0.001,1.0,lf,direct,1.0,before,crosstalk,E↔I クロストーク,systematic,no,assumed,0.1,0.0573
+1,0.001,1.0,lf,direct,1.0,before,excitation_leak,励振の漏れ込み,systematic,no,assumed,0.01,0.00573
+1,0.001,1.0,lf,direct,1.0,before,harmonic_alias,高調波の折返し,systematic,no,assumed,0,0
+1,0.001,1.0,lf,direct,1.0,before,total_rss95,合計（RSS、95 %）,,,,0.19,0.0739
+1,0.001,1.0,lf,direct,1.0,before,total_linear,合計（線形和）,,,,0.331,0.109
+100,1,1.0,lf,direct,1.0,before,random_noise,ランダム雑音,random,no,datasheet+design (1/f below 1 kHz assumed),9.61e-05,5.51e-05
+100,1,1.0,lf,direct,1.0,before,channel_mismatch,E/I チャネル不整合,systematic,yes,simulation (tolerances partly assumed),0.14,0.00404
+100,1,1.0,lf,direct,1.0,before,static_skew,E/I 経路の時間差,systematic,yes,assumed,0,7.2e-07
+100,1,1.0,lf,direct,1.0,before,crosstalk,E↔I クロストーク,systematic,no,assumed,0.000141,8.1e-05
+100,1,1.0,lf,direct,1.0,before,excitation_leak,励振の漏れ込み,systematic,no,assumed,1.41e-05,8.1e-06
+100,1,1.0,lf,direct,1.0,before,harmonic_alias,高調波の折返し,systematic,no,assumed,0,0
+100,1,1.0,lf,direct,1.0,before,total_rss95,合計（RSS、95 %）,,,,0.14,0.00404
+100,1,1.0,lf,direct,1.0,before,total_linear,合計（線形和）,,,,0.14,0.00418
+100,0.01,1.0,lf,direct,1.0,before,random_noise,ランダム雑音,random,no,datasheet+design (1/f below 1 kHz assumed),0.0068,0.00389
+100,0.01,1.0,lf,direct,1.0,before,channel_mismatch,E/I チャネル不整合,systematic,yes,simulation (tolerances partly assumed),0.14,0.00404
+100,0.01,1.0,lf,direct,1.0,before,static_skew,E/I 経路の時間差,systematic,yes,assumed,0,7.2e-07
+100,0.01,1.0,lf,direct,1.0,before,crosstalk,E↔I クロストーク,systematic,no,assumed,0.01,0.00573
+100,0.01,1.0,lf,direct,1.0,before,excitation_leak,励振の漏れ込み,systematic,no,assumed,0.001,0.000573
+100,0.01,1.0,lf,direct,1.0,before,harmonic_alias,高調波の折返し,systematic,no,assumed,0,0
+100,0.01,1.0,lf,direct,1.0,before,total_rss95,合計（RSS、95 %）,,,,0.14,0.00804
+100,0.01,1.0,lf,direct,1.0,before,total_linear,合計（線形和）,,,,0.157,0.0142
+100,0.001,1.0,lf,direct,1.0,before,random_noise,ランダム雑音,random,no,datasheet+design (1/f below 1 kHz assumed),0.068,0.0389
+100,0.001,1.0,lf,direct,1.0,before,channel_mismatch,E/I チャネル不整合,systematic,yes,simulation (tolerances partly assumed),0.14,0.00404
+100,0.001,1.0,lf,direct,1.0,before,static_skew,E/I 経路の時間差,systematic,yes,assumed,0,7.2e-07
+100,0.001,1.0,lf,direct,1.0,before,crosstalk,E↔I クロストーク,systematic,no,assumed,0.1,0.0573
+100,0.001,1.0,lf,direct,1.0,before,excitation_leak,励振の漏れ込み,systematic,no,assumed,0.01,0.00573
+100,0.001,1.0,lf,direct,1.0,before,harmonic_alias,高調波の折返し,systematic,no,assumed,0,0
+100,0.001,1.0,lf,direct,1.0,before,total_rss95,合計（RSS、95 %）,,,,0.185,0.0696
+100,0.001,1.0,lf,direct,1.0,before,total_linear,合計（線形和）,,,,0.318,0.106
+999,1,1.0,lf,direct,1.0,before,random_noise,ランダム雑音,random,no,datasheet+design (1/f below 1 kHz assumed),9.6e-05,5.5e-05
+999,1,1.0,lf,direct,1.0,before,channel_mismatch,E/I チャネル不整合,systematic,yes,simulation (tolerances partly assumed),0.139,0.0402
+999,1,1.0,lf,direct,1.0,before,static_skew,E/I 経路の時間差,systematic,yes,assumed,0,7.19e-06
+999,1,1.0,lf,direct,1.0,before,crosstalk,E↔I クロストーク,systematic,no,assumed,0.000141,8.1e-05
+999,1,1.0,lf,direct,1.0,before,excitation_leak,励振の漏れ込み,systematic,no,assumed,1.41e-05,8.1e-06
+999,1,1.0,lf,direct,1.0,before,harmonic_alias,高調波の折返し,systematic,no,assumed,0,0
+999,1,1.0,lf,direct,1.0,before,total_rss95,合計（RSS、95 %）,,,,0.139,0.0402
+999,1,1.0,lf,direct,1.0,before,total_linear,合計（線形和）,,,,0.14,0.0404
+999,0.01,1.0,lf,direct,1.0,before,random_noise,ランダム雑音,random,no,datasheet+design (1/f below 1 kHz assumed),0.00679,0.00389
+999,0.01,1.0,lf,direct,1.0,before,channel_mismatch,E/I チャネル不整合,systematic,yes,simulation (tolerances partly assumed),0.139,0.0402
+999,0.01,1.0,lf,direct,1.0,before,static_skew,E/I 経路の時間差,systematic,yes,assumed,0,7.19e-06
+999,0.01,1.0,lf,direct,1.0,before,crosstalk,E↔I クロストーク,systematic,no,assumed,0.01,0.00573
+999,0.01,1.0,lf,direct,1.0,before,excitation_leak,励振の漏れ込み,systematic,no,assumed,0.001,0.000573
+999,0.01,1.0,lf,direct,1.0,before,harmonic_alias,高調波の折返し,systematic,no,assumed,0,0
+999,0.01,1.0,lf,direct,1.0,before,total_rss95,合計（RSS、95 %）,,,,0.14,0.0408
+999,0.01,1.0,lf,direct,1.0,before,total_linear,合計（線形和）,,,,0.157,0.0504
+999,0.001,1.0,lf,direct,1.0,before,random_noise,ランダム雑音,random,no,datasheet+design (1/f below 1 kHz assumed),0.0679,0.0389
+999,0.001,1.0,lf,direct,1.0,before,channel_mismatch,E/I チャネル不整合,systematic,yes,simulation (tolerances partly assumed),0.139,0.0402
+999,0.001,1.0,lf,direct,1.0,before,static_skew,E/I 経路の時間差,systematic,yes,assumed,0,7.19e-06
+999,0.001,1.0,lf,direct,1.0,before,crosstalk,E↔I クロストーク,systematic,no,assumed,0.1,0.0573
+999,0.001,1.0,lf,direct,1.0,before,excitation_leak,励振の漏れ込み,systematic,no,assumed,0.01,0.00573
+999,0.001,1.0,lf,direct,1.0,before,harmonic_alias,高調波の折返し,systematic,no,assumed,0,0
+999,0.001,1.0,lf,direct,1.0,before,total_rss95,合計（RSS、95 %）,,,,0.185,0.0803
+999,0.001,1.0,lf,direct,1.0,before,total_linear,合計（線形和）,,,,0.317,0.142
+1000,1,1.0,hf,direct,1.0,before,random_noise,ランダム雑音,random,no,datasheet+design (1/f below 1 kHz assumed),1.43e-05,8.21e-06
+1000,1,1.0,hf,direct,1.0,before,channel_mismatch,E/I チャネル不整合,systematic,yes,simulation (tolerances partly assumed),0.182,0.000159
+1000,1,1.0,hf,direct,1.0,before,static_skew,E/I 経路の時間差,systematic,yes,assumed,0,7.2e-06
+1000,1,1.0,hf,direct,1.0,before,crosstalk,E↔I クロストーク,systematic,no,assumed,0.000141,8.1e-05
+1000,1,1.0,hf,direct,1.0,before,excitation_leak,励振の漏れ込み,systematic,no,assumed,1.41e-05,8.1e-06
+1000,1,1.0,hf,direct,1.0,before,harmonic_alias,高調波の折返し,systematic,no,assumed,0.00011,6.32e-05
+1000,1,1.0,hf,direct,1.0,before,total_rss95,合計（RSS、95 %）,,,,0.182,0.00019
+1000,1,1.0,hf,direct,1.0,before,total_linear,合計（線形和）,,,,0.182,0.000327
+1000,0.01,1.0,hf,direct,1.0,before,random_noise,ランダム雑音,random,no,datasheet+design (1/f below 1 kHz assumed),0.00101,0.00058
+1000,0.01,1.0,hf,direct,1.0,before,channel_mismatch,E/I チャネル不整合,systematic,yes,simulation (tolerances partly assumed),0.182,0.000159
+1000,0.01,1.0,hf,direct,1.0,before,static_skew,E/I 経路の時間差,systematic,yes,assumed,0,7.2e-06
+1000,0.01,1.0,hf,direct,1.0,before,crosstalk,E↔I クロストーク,systematic,no,assumed,0.01,0.00573
+1000,0.01,1.0,hf,direct,1.0,before,excitation_leak,励振の漏れ込み,systematic,no,assumed,0.001,0.000573
+1000,0.01,1.0,hf,direct,1.0,before,harmonic_alias,高調波の折返し,systematic,no,assumed,0.00011,6.32e-05
+1000,0.01,1.0,hf,direct,1.0,before,total_rss95,合計（RSS、95 %）,,,,0.182,0.00579
+1000,0.01,1.0,hf,direct,1.0,before,total_linear,合計（線形和）,,,,0.194,0.00711
+1000,0.001,1.0,hf,direct,1.0,before,random_noise,ランダム雑音,random,no,datasheet+design (1/f below 1 kHz assumed),0.0101,0.0058
+1000,0.001,1.0,hf,direct,1.0,before,channel_mismatch,E/I チャネル不整合,systematic,yes,simulation (tolerances partly assumed),0.182,0.000159
+1000,0.001,1.0,hf,direct,1.0,before,static_skew,E/I 経路の時間差,systematic,yes,assumed,0,7.2e-06
+1000,0.001,1.0,hf,direct,1.0,before,crosstalk,E↔I クロストーク,systematic,no,assumed,0.1,0.0573
+1000,0.001,1.0,hf,direct,1.0,before,excitation_leak,励振の漏れ込み,systematic,no,assumed,0.01,0.00573
+1000,0.001,1.0,hf,direct,1.0,before,harmonic_alias,高調波の折返し,systematic,no,assumed,0.00011,6.32e-05
+1000,0.001,1.0,hf,direct,1.0,before,total_rss95,合計（RSS、95 %）,,,,0.208,0.0579
+1000,0.001,1.0,hf,direct,1.0,before,total_linear,合計（線形和）,,,,0.302,0.0691
+100000,1,1.0,hf,direct,1.0,before,random_noise,ランダム雑音,random,no,datasheet+design (1/f below 1 kHz assumed),1.42e-05,8.13e-06
+100000,1,1.0,hf,direct,1.0,before,channel_mismatch,E/I チャネル不整合,systematic,yes,simulation (tolerances partly assumed),0.182,0.0159
+100000,1,1.0,hf,direct,1.0,before,static_skew,E/I 経路の時間差,systematic,yes,assumed,0,0.00072
+100000,1,1.0,hf,direct,1.0,before,crosstalk,E↔I クロストーク,systematic,no,assumed,0.000141,8.1e-05
+100000,1,1.0,hf,direct,1.0,before,excitation_leak,励振の漏れ込み,systematic,no,assumed,1.41e-05,8.1e-06
+100000,1,1.0,hf,direct,1.0,before,harmonic_alias,高調波の折返し,systematic,no,assumed,1.1e-06,6.32e-07
+100000,1,1.0,hf,direct,1.0,before,total_rss95,合計（RSS、95 %）,,,,0.182,0.0159
+100000,1,1.0,hf,direct,1.0,before,total_linear,合計（線形和）,,,,0.182,0.0167
+100000,0.01,1.0,hf,direct,1.0,before,random_noise,ランダム雑音,random,no,datasheet+design (1/f below 1 kHz assumed),0.001,0.000575
+100000,0.01,1.0,hf,direct,1.0,before,channel_mismatch,E/I チャネル不整合,systematic,yes,simulation (tolerances partly assumed),0.182,0.0159
+100000,0.01,1.0,hf,direct,1.0,before,static_skew,E/I 経路の時間差,systematic,yes,assumed,0,0.00072
+100000,0.01,1.0,hf,direct,1.0,before,crosstalk,E↔I クロストーク,systematic,no,assumed,0.01,0.00573
+100000,0.01,1.0,hf,direct,1.0,before,excitation_leak,励振の漏れ込み,systematic,no,assumed,0.001,0.000573
+100000,0.01,1.0,hf,direct,1.0,before,harmonic_alias,高調波の折返し,systematic,no,assumed,1.1e-06,6.32e-07
+100000,0.01,1.0,hf,direct,1.0,before,total_rss95,合計（RSS、95 %）,,,,0.182,0.0169
+100000,0.01,1.0,hf,direct,1.0,before,total_linear,合計（線形和）,,,,0.194,0.0235
+100000,0.001,1.0,hf,direct,1.0,before,random_noise,ランダム雑音,random,no,datasheet+design (1/f below 1 kHz assumed),0.01,0.00575
+100000,0.001,1.0,hf,direct,1.0,before,channel_mismatch,E/I チャネル不整合,systematic,yes,simulation (tolerances partly assumed),0.182,0.0159
+100000,0.001,1.0,hf,direct,1.0,before,static_skew,E/I 経路の時間差,systematic,yes,assumed,0,0.00072
+100000,0.001,1.0,hf,direct,1.0,before,crosstalk,E↔I クロストーク,systematic,no,assumed,0.1,0.0573
+100000,0.001,1.0,hf,direct,1.0,before,excitation_leak,励振の漏れ込み,systematic,no,assumed,0.01,0.00573
+100000,0.001,1.0,hf,direct,1.0,before,harmonic_alias,高調波の折返し,systematic,no,assumed,1.1e-06,6.32e-07
+100000,0.001,1.0,hf,direct,1.0,before,total_rss95,合計（RSS、95 %）,,,,0.208,0.06
+100000,0.001,1.0,hf,direct,1.0,before,total_linear,合計（線形和）,,,,0.302,0.0854
+1e+06,1,1.0,hf,direct,1.0,before,random_noise,ランダム雑音,random,no,datasheet+design (1/f below 1 kHz assumed),1.42e-05,8.14e-06
+1e+06,1,1.0,hf,direct,1.0,before,channel_mismatch,E/I チャネル不整合,systematic,yes,simulation (tolerances partly assumed),0.184,0.159
+1e+06,1,1.0,hf,direct,1.0,before,static_skew,E/I 経路の時間差,systematic,yes,assumed,0,0.0072
+1e+06,1,1.0,hf,direct,1.0,before,crosstalk,E↔I クロストーク,systematic,no,assumed,0.00141,0.00081
+1e+06,1,1.0,hf,direct,1.0,before,excitation_leak,励振の漏れ込み,systematic,no,assumed,0.000141,8.1e-05
+1e+06,1,1.0,hf,direct,1.0,before,harmonic_alias,高調波の折返し,systematic,no,assumed,1.08e-07,6.18e-08
+1e+06,1,1.0,hf,direct,1.0,before,total_rss95,合計（RSS、95 %）,,,,0.184,0.159
+1e+06,1,1.0,hf,direct,1.0,before,total_linear,合計（線形和）,,,,0.186,0.167
+1e+06,0.01,1.0,hf,direct,1.0,before,random_noise,ランダム雑音,random,no,datasheet+design (1/f below 1 kHz assumed),0.001,0.000576
+1e+06,0.01,1.0,hf,direct,1.0,before,channel_mismatch,E/I チャネル不整合,systematic,yes,simulation (tolerances partly assumed),0.184,0.159
+1e+06,0.01,1.0,hf,direct,1.0,before,static_skew,E/I 経路の時間差,systematic,yes,assumed,0,0.0072
+1e+06,0.01,1.0,hf,direct,1.0,before,crosstalk,E↔I クロストーク,systematic,no,assumed,0.1,0.0573
+1e+06,0.01,1.0,hf,direct,1.0,before,excitation_leak,励振の漏れ込み,systematic,no,assumed,0.01,0.00573
+1e+06,0.01,1.0,hf,direct,1.0,before,harmonic_alias,高調波の折返し,systematic,no,assumed,1.08e-07,6.18e-08
+1e+06,0.01,1.0,hf,direct,1.0,before,total_rss95,合計（RSS、95 %）,,,,0.21,0.169
+1e+06,0.01,1.0,hf,direct,1.0,before,total_linear,合計（線形和）,,,,0.295,0.229
+1e+06,0.001,1.0,hf,direct,1.0,before,random_noise,ランダム雑音,random,no,datasheet+design (1/f below 1 kHz assumed),0.01,0.00576
+1e+06,0.001,1.0,hf,direct,1.0,before,channel_mismatch,E/I チャネル不整合,systematic,yes,simulation (tolerances partly assumed),0.184,0.159
+1e+06,0.001,1.0,hf,direct,1.0,before,static_skew,E/I 経路の時間差,systematic,yes,assumed,0,0.0072
+1e+06,0.001,1.0,hf,direct,1.0,before,crosstalk,E↔I クロストーク,systematic,no,assumed,1,0.573
+1e+06,0.001,1.0,hf,direct,1.0,before,excitation_leak,励振の漏れ込み,systematic,no,assumed,0.1,0.0573
+1e+06,0.001,1.0,hf,direct,1.0,before,harmonic_alias,高調波の折返し,systematic,no,assumed,1.08e-07,6.18e-08
+1e+06,0.001,1.0,hf,direct,1.0,before,total_rss95,合計（RSS、95 %）,,,,1.02,0.597
+1e+06,0.001,1.0,hf,direct,1.0,before,total_linear,合計（線形和）,,,,1.29,0.802
+1e+07,1,1.0,hf,direct,1.0,before,random_noise,ランダム雑音,random,no,datasheet+design (1/f below 1 kHz assumed),1.64e-05,9.38e-06
+1e+07,1,1.0,hf,direct,1.0,before,channel_mismatch,E/I チャネル不整合,systematic,yes,simulation (tolerances partly assumed),0.391,1.57
+1e+07,1,1.0,hf,direct,1.0,before,static_skew,E/I 経路の時間差,systematic,yes,assumed,0,0.072
+1e+07,1,1.0,hf,direct,1.0,before,crosstalk,E↔I クロストーク,systematic,no,assumed,0.0141,0.0081
+1e+07,1,1.0,hf,direct,1.0,before,excitation_leak,励振の漏れ込み,systematic,no,assumed,0.00141,0.00081
+1e+07,1,1.0,hf,direct,1.0,before,harmonic_alias,高調波の折返し,systematic,no,assumed,0.0967,0.0554
+1e+07,1,1.0,hf,direct,1.0,before,total_rss95,合計（RSS、95 %）,,,,0.403,1.57
+1e+07,1,1.0,hf,direct,1.0,before,total_linear,合計（線形和）,,,,0.503,1.71
+1e+07,0.01,1.0,hf,direct,1.0,before,random_noise,ランダム雑音,random,no,datasheet+design (1/f below 1 kHz assumed),0.00116,0.000663
+1e+07,0.01,1.0,hf,direct,1.0,before,channel_mismatch,E/I チャネル不整合,systematic,yes,simulation (tolerances partly assumed),0.391,1.57
+1e+07,0.01,1.0,hf,direct,1.0,before,static_skew,E/I 経路の時間差,systematic,yes,assumed,0,0.072
+1e+07,0.01,1.0,hf,direct,1.0,before,crosstalk,E↔I クロストーク,systematic,no,assumed,1,0.573
+1e+07,0.01,1.0,hf,direct,1.0,before,excitation_leak,励振の漏れ込み,systematic,no,assumed,0.1,0.0573
+1e+07,0.01,1.0,hf,direct,1.0,before,harmonic_alias,高調波の折返し,systematic,no,assumed,0.0967,0.0554
+1e+07,0.01,1.0,hf,direct,1.0,before,total_rss95,合計（RSS、95 %）,,,,1.08,1.67
+1e+07,0.01,1.0,hf,direct,1.0,before,total_linear,合計（線形和）,,,,1.59,2.33
+1e+07,0.001,1.0,hf,direct,1.0,before,random_noise,ランダム雑音,random,no,datasheet+design (1/f below 1 kHz assumed),0.0116,0.00663
+1e+07,0.001,1.0,hf,direct,1.0,before,channel_mismatch,E/I チャネル不整合,systematic,yes,simulation (tolerances partly assumed),0.391,1.57
+1e+07,0.001,1.0,hf,direct,1.0,before,static_skew,E/I 経路の時間差,systematic,yes,assumed,0,0.072
+1e+07,0.001,1.0,hf,direct,1.0,before,crosstalk,E↔I クロストーク,systematic,no,assumed,10,5.73
+1e+07,0.001,1.0,hf,direct,1.0,before,excitation_leak,励振の漏れ込み,systematic,no,assumed,1,0.573
+1e+07,0.001,1.0,hf,direct,1.0,before,harmonic_alias,高調波の折返し,systematic,no,assumed,0.0967,0.0554
+1e+07,0.001,1.0,hf,direct,1.0,before,total_rss95,合計（RSS、95 %）,,,,10.1,5.97
+1e+07,0.001,1.0,hf,direct,1.0,before,total_linear,合計（線形和）,,,,11.5,8.01
+0.01,1,1.0,lf,direct,1.0,after,random_noise,ランダム雑音,random,no,datasheet+design (1/f below 1 kHz assumed),6.31e-05,3.61e-05
+0.01,1,1.0,lf,direct,1.0,after,cal_reference,校正用分配の非対称,systematic,residual,assumed,0.01,1.8e-11
+0.01,1,1.0,lf,direct,1.0,after,cal_noise,校正測定の雑音,random,residual,derived,5.04e-05,2.89e-05
+0.01,1,1.0,lf,direct,1.0,after,temperature_drift,温度ドリフト,systematic,residual,datasheet+assumed,0.0354,3.56e-11
+0.01,1,1.0,lf,direct,1.0,after,crosstalk,E↔I クロストーク,systematic,no,assumed,0.000141,8.1e-05
+0.01,1,1.0,lf,direct,1.0,after,excitation_leak,励振の漏れ込み,systematic,no,assumed,1.41e-05,8.1e-06
+0.01,1,1.0,lf,direct,1.0,after,harmonic_alias,高調波の折返し,systematic,no,assumed,0,0
+0.01,1,1.0,lf,direct,1.0,after,total_rss95,合計（RSS、95 %）,,,,0.0367,9.37e-05
+0.01,1,1.0,lf,direct,1.0,after,total_linear,合計（線形和）,,,,0.0456,0.000154
+0.01,0.01,1.0,lf,direct,1.0,after,random_noise,ランダム雑音,random,no,datasheet+design (1/f below 1 kHz assumed),0.00446,0.00255
+0.01,0.01,1.0,lf,direct,1.0,after,cal_reference,校正用分配の非対称,systematic,residual,assumed,0.01,1.8e-11
+0.01,0.01,1.0,lf,direct,1.0,after,cal_noise,校正測定の雑音,random,residual,derived,5.04e-05,2.89e-05
+0.01,0.01,1.0,lf,direct,1.0,after,temperature_drift,温度ドリフト,systematic,residual,datasheet+assumed,0.0354,3.56e-11
+0.01,0.01,1.0,lf,direct,1.0,after,crosstalk,E↔I クロストーク,systematic,no,assumed,0.01,0.00573
+0.01,0.01,1.0,lf,direct,1.0,after,excitation_leak,励振の漏れ込み,systematic,no,assumed,0.001,0.000573
+0.01,0.01,1.0,lf,direct,1.0,after,harmonic_alias,高調波の折返し,systematic,no,assumed,0,0
+0.01,0.01,1.0,lf,direct,1.0,after,total_rss95,合計（RSS、95 %）,,,,0.0384,0.0063
+0.01,0.01,1.0,lf,direct,1.0,after,total_linear,合計（線形和）,,,,0.0609,0.00889
+0.01,0.001,1.0,lf,direct,1.0,after,random_noise,ランダム雑音,random,no,datasheet+design (1/f below 1 kHz assumed),0.0446,0.0255
+0.01,0.001,1.0,lf,direct,1.0,after,cal_reference,校正用分配の非対称,systematic,residual,assumed,0.01,1.8e-11
+0.01,0.001,1.0,lf,direct,1.0,after,cal_noise,校正測定の雑音,random,residual,derived,5.04e-05,2.89e-05
+0.01,0.001,1.0,lf,direct,1.0,after,temperature_drift,温度ドリフト,systematic,residual,datasheet+assumed,0.0354,3.56e-11
+0.01,0.001,1.0,lf,direct,1.0,after,crosstalk,E↔I クロストーク,systematic,no,assumed,0.1,0.0573
+0.01,0.001,1.0,lf,direct,1.0,after,excitation_leak,励振の漏れ込み,systematic,no,assumed,0.01,0.00573
+0.01,0.001,1.0,lf,direct,1.0,after,harmonic_alias,高調波の折返し,systematic,no,assumed,0,0
+0.01,0.001,1.0,lf,direct,1.0,after,total_rss95,合計（RSS、95 %）,,,,0.116,0.063
+0.01,0.001,1.0,lf,direct,1.0,after,total_linear,合計（線形和）,,,,0.2,0.0886
+1,1,1.0,lf,direct,1.0,after,random_noise,ランダム雑音,random,no,datasheet+design (1/f below 1 kHz assumed),0.000114,6.55e-05
+1,1,1.0,lf,direct,1.0,after,cal_reference,校正用分配の非対称,systematic,residual,assumed,0.01,1.8e-09
+1,1,1.0,lf,direct,1.0,after,cal_noise,校正測定の雑音,random,residual,derived,2.89e-05,1.66e-05
+1,1,1.0,lf,direct,1.0,after,temperature_drift,温度ドリフト,systematic,residual,datasheet+assumed,0.0354,3.55e-09
+1,1,1.0,lf,direct,1.0,after,crosstalk,E↔I クロストーク,systematic,no,assumed,0.000141,8.1e-05
+1,1,1.0,lf,direct,1.0,after,excitation_leak,励振の漏れ込み,systematic,no,assumed,1.41e-05,8.1e-06
+1,1,1.0,lf,direct,1.0,after,harmonic_alias,高調波の折返し,systematic,no,assumed,0,0
+1,1,1.0,lf,direct,1.0,after,total_rss95,合計（RSS、95 %）,,,,0.0367,0.000106
+1,1,1.0,lf,direct,1.0,after,total_linear,合計（線形和）,,,,0.0457,0.000171
+1,0.01,1.0,lf,direct,1.0,after,random_noise,ランダム雑音,random,no,datasheet+design (1/f below 1 kHz assumed),0.00809,0.00463
+1,0.01,1.0,lf,direct,1.0,after,cal_reference,校正用分配の非対称,systematic,residual,assumed,0.01,1.8e-09
+1,0.01,1.0,lf,direct,1.0,after,cal_noise,校正測定の雑音,random,residual,derived,2.89e-05,1.66e-05
+1,0.01,1.0,lf,direct,1.0,after,temperature_drift,温度ドリフト,systematic,residual,datasheet+assumed,0.0354,3.55e-09
+1,0.01,1.0,lf,direct,1.0,after,crosstalk,E↔I クロストーク,systematic,no,assumed,0.01,0.00573
+1,0.01,1.0,lf,direct,1.0,after,excitation_leak,励振の漏れ込み,systematic,no,assumed,0.001,0.000573
+1,0.01,1.0,lf,direct,1.0,after,harmonic_alias,高調波の折返し,systematic,no,assumed,0,0
+1,0.01,1.0,lf,direct,1.0,after,total_rss95,合計（RSS、95 %）,,,,0.0389,0.00739
+1,0.01,1.0,lf,direct,1.0,after,total_linear,合計（線形和）,,,,0.0645,0.011
+1,0.001,1.0,lf,direct,1.0,after,random_noise,ランダム雑音,random,no,datasheet+design (1/f below 1 kHz assumed),0.0809,0.0463
+1,0.001,1.0,lf,direct,1.0,after,cal_reference,校正用分配の非対称,systematic,residual,assumed,0.01,1.8e-09
+1,0.001,1.0,lf,direct,1.0,after,cal_noise,校正測定の雑音,random,residual,derived,2.89e-05,1.66e-05
+1,0.001,1.0,lf,direct,1.0,after,temperature_drift,温度ドリフト,systematic,residual,datasheet+assumed,0.0354,3.55e-09
+1,0.001,1.0,lf,direct,1.0,after,crosstalk,E↔I クロストーク,systematic,no,assumed,0.1,0.0573
+1,0.001,1.0,lf,direct,1.0,after,excitation_leak,励振の漏れ込み,systematic,no,assumed,0.01,0.00573
+1,0.001,1.0,lf,direct,1.0,after,harmonic_alias,高調波の折返し,systematic,no,assumed,0,0
+1,0.001,1.0,lf,direct,1.0,after,total_rss95,合計（RSS、95 %）,,,,0.134,0.0739
+1,0.001,1.0,lf,direct,1.0,after,total_linear,合計（線形和）,,,,0.236,0.109
+100,1,1.0,lf,direct,1.0,after,random_noise,ランダム雑音,random,no,datasheet+design (1/f below 1 kHz assumed),9.61e-05,5.51e-05
+100,1,1.0,lf,direct,1.0,after,cal_reference,校正用分配の非対称,systematic,residual,assumed,0.01,1.8e-07
+100,1,1.0,lf,direct,1.0,after,cal_noise,校正測定の雑音,random,residual,derived,2.43e-05,1.39e-05
+100,1,1.0,lf,direct,1.0,after,temperature_drift,温度ドリフト,systematic,residual,datasheet+assumed,0.0354,3.55e-07
+100,1,1.0,lf,direct,1.0,after,crosstalk,E↔I クロストーク,systematic,no,assumed,0.000141,8.1e-05
+100,1,1.0,lf,direct,1.0,after,excitation_leak,励振の漏れ込み,systematic,no,assumed,1.41e-05,8.1e-06
+100,1,1.0,lf,direct,1.0,after,harmonic_alias,高調波の折返し,systematic,no,assumed,0,0
+100,1,1.0,lf,direct,1.0,after,total_rss95,合計（RSS、95 %）,,,,0.0367,9.93e-05
+100,1,1.0,lf,direct,1.0,after,total_linear,合計（線形和）,,,,0.0456,0.000159
+100,0.01,1.0,lf,direct,1.0,after,random_noise,ランダム雑音,random,no,datasheet+design (1/f below 1 kHz assumed),0.0068,0.00389
+100,0.01,1.0,lf,direct,1.0,after,cal_reference,校正用分配の非対称,systematic,residual,assumed,0.01,1.8e-07
+100,0.01,1.0,lf,direct,1.0,after,cal_noise,校正測定の雑音,random,residual,derived,2.43e-05,1.39e-05
+100,0.01,1.0,lf,direct,1.0,after,temperature_drift,温度ドリフト,systematic,residual,datasheet+assumed,0.0354,3.55e-07
+100,0.01,1.0,lf,direct,1.0,after,crosstalk,E↔I クロストーク,systematic,no,assumed,0.01,0.00573
+100,0.01,1.0,lf,direct,1.0,after,excitation_leak,励振の漏れ込み,systematic,no,assumed,0.001,0.000573
+100,0.01,1.0,lf,direct,1.0,after,harmonic_alias,高調波の折返し,systematic,no,assumed,0,0
+100,0.01,1.0,lf,direct,1.0,after,total_rss95,合計（RSS、95 %）,,,,0.0387,0.00695
+100,0.01,1.0,lf,direct,1.0,after,total_linear,合計（線形和）,,,,0.0632,0.0102
+100,0.001,1.0,lf,direct,1.0,after,random_noise,ランダム雑音,random,no,datasheet+design (1/f below 1 kHz assumed),0.068,0.0389
+100,0.001,1.0,lf,direct,1.0,after,cal_reference,校正用分配の非対称,systematic,residual,assumed,0.01,1.8e-07
+100,0.001,1.0,lf,direct,1.0,after,cal_noise,校正測定の雑音,random,residual,derived,2.43e-05,1.39e-05
+100,0.001,1.0,lf,direct,1.0,after,temperature_drift,温度ドリフト,systematic,residual,datasheet+assumed,0.0354,3.55e-07
+100,0.001,1.0,lf,direct,1.0,after,crosstalk,E↔I クロストーク,systematic,no,assumed,0.1,0.0573
+100,0.001,1.0,lf,direct,1.0,after,excitation_leak,励振の漏れ込み,systematic,no,assumed,0.01,0.00573
+100,0.001,1.0,lf,direct,1.0,after,harmonic_alias,高調波の折返し,systematic,no,assumed,0,0
+100,0.001,1.0,lf,direct,1.0,after,total_rss95,合計（RSS、95 %）,,,,0.127,0.0695
+100,0.001,1.0,lf,direct,1.0,after,total_linear,合計（線形和）,,,,0.223,0.102
+999,1,1.0,lf,direct,1.0,after,random_noise,ランダム雑音,random,no,datasheet+design (1/f below 1 kHz assumed),9.6e-05,5.5e-05
+999,1,1.0,lf,direct,1.0,after,cal_reference,校正用分配の非対称,systematic,residual,assumed,0.01,1.8e-06
+999,1,1.0,lf,direct,1.0,after,cal_noise,校正測定の雑音,random,residual,derived,2.43e-05,1.39e-05
+999,1,1.0,lf,direct,1.0,after,temperature_drift,温度ドリフト,systematic,residual,datasheet+assumed,0.0354,3.55e-06
+999,1,1.0,lf,direct,1.0,after,crosstalk,E↔I クロストーク,systematic,no,assumed,0.000141,8.1e-05
+999,1,1.0,lf,direct,1.0,after,excitation_leak,励振の漏れ込み,systematic,no,assumed,1.41e-05,8.1e-06
+999,1,1.0,lf,direct,1.0,after,harmonic_alias,高調波の折返し,systematic,no,assumed,0,0
+999,1,1.0,lf,direct,1.0,after,total_rss95,合計（RSS、95 %）,,,,0.0367,9.93e-05
+999,1,1.0,lf,direct,1.0,after,total_linear,合計（線形和）,,,,0.0456,0.000163
+999,0.01,1.0,lf,direct,1.0,after,random_noise,ランダム雑音,random,no,datasheet+design (1/f below 1 kHz assumed),0.00679,0.00389
+999,0.01,1.0,lf,direct,1.0,after,cal_reference,校正用分配の非対称,systematic,residual,assumed,0.01,1.8e-06
+999,0.01,1.0,lf,direct,1.0,after,cal_noise,校正測定の雑音,random,residual,derived,2.43e-05,1.39e-05
+999,0.01,1.0,lf,direct,1.0,after,temperature_drift,温度ドリフト,systematic,residual,datasheet+assumed,0.0354,3.55e-06
+999,0.01,1.0,lf,direct,1.0,after,crosstalk,E↔I クロストーク,systematic,no,assumed,0.01,0.00573
+999,0.01,1.0,lf,direct,1.0,after,excitation_leak,励振の漏れ込み,systematic,no,assumed,0.001,0.000573
+999,0.01,1.0,lf,direct,1.0,after,harmonic_alias,高調波の折返し,systematic,no,assumed,0,0
+999,0.01,1.0,lf,direct,1.0,after,total_rss95,合計（RSS、95 %）,,,,0.0387,0.00695
+999,0.01,1.0,lf,direct,1.0,after,total_linear,合計（線形和）,,,,0.0632,0.0102
+999,0.001,1.0,lf,direct,1.0,after,random_noise,ランダム雑音,random,no,datasheet+design (1/f below 1 kHz assumed),0.0679,0.0389
+999,0.001,1.0,lf,direct,1.0,after,cal_reference,校正用分配の非対称,systematic,residual,assumed,0.01,1.8e-06
+999,0.001,1.0,lf,direct,1.0,after,cal_noise,校正測定の雑音,random,residual,derived,2.43e-05,1.39e-05
+999,0.001,1.0,lf,direct,1.0,after,temperature_drift,温度ドリフト,systematic,residual,datasheet+assumed,0.0354,3.55e-06
+999,0.001,1.0,lf,direct,1.0,after,crosstalk,E↔I クロストーク,systematic,no,assumed,0.1,0.0573
+999,0.001,1.0,lf,direct,1.0,after,excitation_leak,励振の漏れ込み,systematic,no,assumed,0.01,0.00573
+999,0.001,1.0,lf,direct,1.0,after,harmonic_alias,高調波の折返し,systematic,no,assumed,0,0
+999,0.001,1.0,lf,direct,1.0,after,total_rss95,合計（RSS、95 %）,,,,0.127,0.0695
+999,0.001,1.0,lf,direct,1.0,after,total_linear,合計（線形和）,,,,0.223,0.102
+1000,1,1.0,hf,direct,1.0,after,random_noise,ランダム雑音,random,no,datasheet+design (1/f below 1 kHz assumed),1.43e-05,8.21e-06
+1000,1,1.0,hf,direct,1.0,after,cal_reference,校正用分配の非対称,systematic,residual,assumed,0.01,1.8e-06
+1000,1,1.0,hf,direct,1.0,after,cal_noise,校正測定の雑音,random,residual,derived,3.62e-06,2.08e-06
+1000,1,1.0,hf,direct,1.0,after,temperature_drift,温度ドリフト,systematic,residual,datasheet+assumed,0.0354,4.42e-06
+1000,1,1.0,hf,direct,1.0,after,crosstalk,E↔I クロストーク,systematic,no,assumed,0.000141,8.1e-05
+1000,1,1.0,hf,direct,1.0,after,excitation_leak,励振の漏れ込み,systematic,no,assumed,1.41e-05,8.1e-06
+1000,1,1.0,hf,direct,1.0,after,harmonic_alias,高調波の折返し,systematic,no,assumed,0.00011,6.32e-05
+1000,1,1.0,hf,direct,1.0,after,total_rss95,合計（RSS、95 %）,,,,0.0367,0.000104
+1000,1,1.0,hf,direct,1.0,after,total_linear,合計（線形和）,,,,0.0456,0.000169
+1000,0.01,1.0,hf,direct,1.0,after,random_noise,ランダム雑音,random,no,datasheet+design (1/f below 1 kHz assumed),0.00101,0.00058
+1000,0.01,1.0,hf,direct,1.0,after,cal_reference,校正用分配の非対称,systematic,residual,assumed,0.01,1.8e-06
+1000,0.01,1.0,hf,direct,1.0,after,cal_noise,校正測定の雑音,random,residual,derived,3.62e-06,2.08e-06
+1000,0.01,1.0,hf,direct,1.0,after,temperature_drift,温度ドリフト,systematic,residual,datasheet+assumed,0.0354,4.42e-06
+1000,0.01,1.0,hf,direct,1.0,after,crosstalk,E↔I クロストーク,systematic,no,assumed,0.01,0.00573
+1000,0.01,1.0,hf,direct,1.0,after,excitation_leak,励振の漏れ込み,systematic,no,assumed,0.001,0.000573
+1000,0.01,1.0,hf,direct,1.0,after,harmonic_alias,高調波の折返し,systematic,no,assumed,0.00011,6.32e-05
+1000,0.01,1.0,hf,direct,1.0,after,total_rss95,合計（RSS、95 %）,,,,0.0381,0.00579
+1000,0.01,1.0,hf,direct,1.0,after,total_linear,合計（線形和）,,,,0.0575,0.00695
+1000,0.001,1.0,hf,direct,1.0,after,random_noise,ランダム雑音,random,no,datasheet+design (1/f below 1 kHz assumed),0.0101,0.0058
+1000,0.001,1.0,hf,direct,1.0,after,cal_reference,校正用分配の非対称,systematic,residual,assumed,0.01,1.8e-06
+1000,0.001,1.0,hf,direct,1.0,after,cal_noise,校正測定の雑音,random,residual,derived,3.62e-06,2.08e-06
+1000,0.001,1.0,hf,direct,1.0,after,temperature_drift,温度ドリフト,systematic,residual,datasheet+assumed,0.0354,4.42e-06
+1000,0.001,1.0,hf,direct,1.0,after,crosstalk,E↔I クロストーク,systematic,no,assumed,0.1,0.0573
+1000,0.001,1.0,hf,direct,1.0,after,excitation_leak,励振の漏れ込み,systematic,no,assumed,0.01,0.00573
+1000,0.001,1.0,hf,direct,1.0,after,harmonic_alias,高調波の折返し,systematic,no,assumed,0.00011,6.32e-05
+1000,0.001,1.0,hf,direct,1.0,after,total_rss95,合計（RSS、95 %）,,,,0.107,0.0579
+1000,0.001,1.0,hf,direct,1.0,after,total_linear,合計（線形和）,,,,0.166,0.0689
+100000,1,1.0,hf,direct,1.0,after,random_noise,ランダム雑音,random,no,datasheet+design (1/f below 1 kHz assumed),1.42e-05,8.13e-06
+100000,1,1.0,hf,direct,1.0,after,cal_reference,校正用分配の非対称,systematic,residual,assumed,0.01,0.00018
+100000,1,1.0,hf,direct,1.0,after,cal_noise,校正測定の雑音,random,residual,derived,3.59e-06,2.06e-06
+100000,1,1.0,hf,direct,1.0,after,temperature_drift,温度ドリフト,systematic,residual,datasheet+assumed,0.0354,0.000442
+100000,1,1.0,hf,direct,1.0,after,crosstalk,E↔I クロストーク,systematic,no,assumed,0.000141,8.1e-05
+100000,1,1.0,hf,direct,1.0,after,excitation_leak,励振の漏れ込み,systematic,no,assumed,1.41e-05,8.1e-06
+100000,1,1.0,hf,direct,1.0,after,harmonic_alias,高調波の折返し,systematic,no,assumed,1.1e-06,6.32e-07
+100000,1,1.0,hf,direct,1.0,after,total_rss95,合計（RSS、95 %）,,,,0.0367,0.000484
+100000,1,1.0,hf,direct,1.0,after,total_linear,合計（線形和）,,,,0.0455,0.000722
+100000,0.01,1.0,hf,direct,1.0,after,random_noise,ランダム雑音,random,no,datasheet+design (1/f below 1 kHz assumed),0.001,0.000575
+100000,0.01,1.0,hf,direct,1.0,after,cal_reference,校正用分配の非対称,systematic,residual,assumed,0.01,0.00018
+100000,0.01,1.0,hf,direct,1.0,after,cal_noise,校正測定の雑音,random,residual,derived,3.59e-06,2.06e-06
+100000,0.01,1.0,hf,direct,1.0,after,temperature_drift,温度ドリフト,systematic,residual,datasheet+assumed,0.0354,0.000442
+100000,0.01,1.0,hf,direct,1.0,after,crosstalk,E↔I クロストーク,systematic,no,assumed,0.01,0.00573
+100000,0.01,1.0,hf,direct,1.0,after,excitation_leak,励振の漏れ込み,systematic,no,assumed,0.001,0.000573
+100000,0.01,1.0,hf,direct,1.0,after,harmonic_alias,高調波の折返し,systematic,no,assumed,1.1e-06,6.32e-07
+100000,0.01,1.0,hf,direct,1.0,after,total_rss95,合計（RSS、95 %）,,,,0.0381,0.00581
+100000,0.01,1.0,hf,direct,1.0,after,total_linear,合計（線形和）,,,,0.0574,0.0075
+100000,0.001,1.0,hf,direct,1.0,after,random_noise,ランダム雑音,random,no,datasheet+design (1/f below 1 kHz assumed),0.01,0.00575
+100000,0.001,1.0,hf,direct,1.0,after,cal_reference,校正用分配の非対称,systematic,residual,assumed,0.01,0.00018
+100000,0.001,1.0,hf,direct,1.0,after,cal_noise,校正測定の雑音,random,residual,derived,3.59e-06,2.06e-06
+100000,0.001,1.0,hf,direct,1.0,after,temperature_drift,温度ドリフト,systematic,residual,datasheet+assumed,0.0354,0.000442
+100000,0.001,1.0,hf,direct,1.0,after,crosstalk,E↔I クロストーク,systematic,no,assumed,0.1,0.0573
+100000,0.001,1.0,hf,direct,1.0,after,excitation_leak,励振の漏れ込み,systematic,no,assumed,0.01,0.00573
+100000,0.001,1.0,hf,direct,1.0,after,harmonic_alias,高調波の折返し,systematic,no,assumed,1.1e-06,6.32e-07
+100000,0.001,1.0,hf,direct,1.0,after,total_rss95,合計（RSS、95 %）,,,,0.107,0.0579
+100000,0.001,1.0,hf,direct,1.0,after,total_linear,合計（線形和）,,,,0.165,0.0694
+1e+06,1,1.0,hf,direct,1.0,after,random_noise,ランダム雑音,random,no,datasheet+design (1/f below 1 kHz assumed),1.42e-05,8.14e-06
+1e+06,1,1.0,hf,direct,1.0,after,cal_reference,校正用分配の非対称,systematic,residual,assumed,0.01,0.0018
+1e+06,1,1.0,hf,direct,1.0,after,cal_noise,校正測定の雑音,random,residual,derived,3.59e-06,2.06e-06
+1e+06,1,1.0,hf,direct,1.0,after,temperature_drift,温度ドリフト,systematic,residual,datasheet+assumed,0.0354,0.00442
+1e+06,1,1.0,hf,direct,1.0,after,crosstalk,E↔I クロストーク,systematic,no,assumed,0.00141,0.00081
+1e+06,1,1.0,hf,direct,1.0,after,excitation_leak,励振の漏れ込み,systematic,no,assumed,0.000141,8.1e-05
+1e+06,1,1.0,hf,direct,1.0,after,harmonic_alias,高調波の折返し,systematic,no,assumed,1.08e-07,6.18e-08
+1e+06,1,1.0,hf,direct,1.0,after,total_rss95,合計（RSS、95 %）,,,,0.0368,0.00484
+1e+06,1,1.0,hf,direct,1.0,after,total_linear,合計（線形和）,,,,0.0469,0.00713
+1e+06,0.01,1.0,hf,direct,1.0,after,random_noise,ランダム雑音,random,no,datasheet+design (1/f below 1 kHz assumed),0.001,0.000576
+1e+06,0.01,1.0,hf,direct,1.0,after,cal_reference,校正用分配の非対称,systematic,residual,assumed,0.01,0.0018
+1e+06,0.01,1.0,hf,direct,1.0,after,cal_noise,校正測定の雑音,random,residual,derived,3.59e-06,2.06e-06
+1e+06,0.01,1.0,hf,direct,1.0,after,temperature_drift,温度ドリフト,systematic,residual,datasheet+assumed,0.0354,0.00442
+1e+06,0.01,1.0,hf,direct,1.0,after,crosstalk,E↔I クロストーク,systematic,no,assumed,0.1,0.0573
+1e+06,0.01,1.0,hf,direct,1.0,after,excitation_leak,励振の漏れ込み,systematic,no,assumed,0.01,0.00573
+1e+06,0.01,1.0,hf,direct,1.0,after,harmonic_alias,高調波の折返し,systematic,no,assumed,1.08e-07,6.18e-08
+1e+06,0.01,1.0,hf,direct,1.0,after,total_rss95,合計（RSS、95 %）,,,,0.107,0.0578
+1e+06,0.01,1.0,hf,direct,1.0,after,total_linear,合計（線形和）,,,,0.156,0.0698
+1e+06,0.001,1.0,hf,direct,1.0,after,random_noise,ランダム雑音,random,no,datasheet+design (1/f below 1 kHz assumed),0.01,0.00576
+1e+06,0.001,1.0,hf,direct,1.0,after,cal_reference,校正用分配の非対称,systematic,residual,assumed,0.01,0.0018
+1e+06,0.001,1.0,hf,direct,1.0,after,cal_noise,校正測定の雑音,random,residual,derived,3.59e-06,2.06e-06
+1e+06,0.001,1.0,hf,direct,1.0,after,temperature_drift,温度ドリフト,systematic,residual,datasheet+assumed,0.0354,0.00442
+1e+06,0.001,1.0,hf,direct,1.0,after,crosstalk,E↔I クロストーク,systematic,no,assumed,1,0.573
+1e+06,0.001,1.0,hf,direct,1.0,after,excitation_leak,励振の漏れ込み,systematic,no,assumed,0.1,0.0573
+1e+06,0.001,1.0,hf,direct,1.0,after,harmonic_alias,高調波の折返し,systematic,no,assumed,1.08e-07,6.18e-08
+1e+06,0.001,1.0,hf,direct,1.0,after,total_rss95,合計（RSS、95 %）,,,,1.01,0.576
+1e+06,0.001,1.0,hf,direct,1.0,after,total_linear,合計（線形和）,,,,1.16,0.642
+1e+07,1,1.0,hf,direct,1.0,after,random_noise,ランダム雑音,random,no,datasheet+design (1/f below 1 kHz assumed),1.64e-05,9.38e-06
+1e+07,1,1.0,hf,direct,1.0,after,cal_reference,校正用分配の非対称,systematic,residual,assumed,0.01,0.018
+1e+07,1,1.0,hf,direct,1.0,after,cal_noise,校正測定の雑音,random,residual,derived,4.14e-06,2.37e-06
+1e+07,1,1.0,hf,direct,1.0,after,temperature_drift,温度ドリフト,systematic,residual,datasheet+assumed,0.0356,0.0446
+1e+07,1,1.0,hf,direct,1.0,after,crosstalk,E↔I クロストーク,systematic,no,assumed,0.0141,0.0081
+1e+07,1,1.0,hf,direct,1.0,after,excitation_leak,励振の漏れ込み,systematic,no,assumed,0.00141,0.00081
+1e+07,1,1.0,hf,direct,1.0,after,harmonic_alias,高調波の折返し,systematic,no,assumed,0.0967,0.0554
+1e+07,1,1.0,hf,direct,1.0,after,total_rss95,合計（RSS、95 %）,,,,0.105,0.0738
+1e+07,1,1.0,hf,direct,1.0,after,total_linear,合計（線形和）,,,,0.158,0.127
+1e+07,0.01,1.0,hf,direct,1.0,after,random_noise,ランダム雑音,random,no,datasheet+design (1/f below 1 kHz assumed),0.00116,0.000663
+1e+07,0.01,1.0,hf,direct,1.0,after,cal_reference,校正用分配の非対称,systematic,residual,assumed,0.01,0.018
+1e+07,0.01,1.0,hf,direct,1.0,after,cal_noise,校正測定の雑音,random,residual,derived,4.14e-06,2.37e-06
+1e+07,0.01,1.0,hf,direct,1.0,after,temperature_drift,温度ドリフト,systematic,residual,datasheet+assumed,0.0356,0.0446
+1e+07,0.01,1.0,hf,direct,1.0,after,crosstalk,E↔I クロストーク,systematic,no,assumed,1,0.573
+1e+07,0.01,1.0,hf,direct,1.0,after,excitation_leak,励振の漏れ込み,systematic,no,assumed,0.1,0.0573
+1e+07,0.01,1.0,hf,direct,1.0,after,harmonic_alias,高調波の折返し,systematic,no,assumed,0.0967,0.0554
+1e+07,0.01,1.0,hf,direct,1.0,after,total_rss95,合計（RSS、95 %）,,,,1.01,0.58
+1e+07,0.01,1.0,hf,direct,1.0,after,total_linear,合計（線形和）,,,,1.24,0.749
+1e+07,0.001,1.0,hf,direct,1.0,after,random_noise,ランダム雑音,random,no,datasheet+design (1/f below 1 kHz assumed),0.0116,0.00663
+1e+07,0.001,1.0,hf,direct,1.0,after,cal_reference,校正用分配の非対称,systematic,residual,assumed,0.01,0.018
+1e+07,0.001,1.0,hf,direct,1.0,after,cal_noise,校正測定の雑音,random,residual,derived,4.14e-06,2.37e-06
+1e+07,0.001,1.0,hf,direct,1.0,after,temperature_drift,温度ドリフト,systematic,residual,datasheet+assumed,0.0356,0.0446
+1e+07,0.001,1.0,hf,direct,1.0,after,crosstalk,E↔I クロストーク,systematic,no,assumed,10,5.73
+1e+07,0.001,1.0,hf,direct,1.0,after,excitation_leak,励振の漏れ込み,systematic,no,assumed,1,0.573
+1e+07,0.001,1.0,hf,direct,1.0,after,harmonic_alias,高調波の折返し,systematic,no,assumed,0.0967,0.0554
+1e+07,0.001,1.0,hf,direct,1.0,after,total_rss95,合計（RSS、95 %）,,,,10.1,5.76
+1e+07,0.001,1.0,hf,direct,1.0,after,total_linear,合計（線形和）,,,,11.2,6.43
