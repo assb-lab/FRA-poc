@@ -65,6 +65,6 @@
 | host/（USB 制御、スイープ、校正、可視化） | 未着手 |
 | accuracy/（§12 インピーダンス確度マップ） | 未着手。誤差モデルの入力（AFE 雑音、ADC 雑音、整合誤差 sim/results.md）は一部あり |
 | hardware/manufacturing/assembly_drawing.pdf | EasyEDA の PCB PDF（シルク・部品面）で代用。専用の組立図は未作成 |
-| hardware/block_diagram.svg | 概略のみ（`scripts/gen_block_diagram.py` で生成） |
+| hardware/block_diagram.svg | 作成済み（`scripts/doc_images.py` で生成） |
 | reports/bringup_and_test.md | 本基板向けの手順と判定基準のみ作成。**実施記録なし** |
 | requirements.md | 指示書 §1 の要求と本設計の対応表のみ（実測による確認なし） |
